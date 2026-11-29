@@ -1,16 +1,16 @@
 {
   "id": "mcclellan_daily",
   "status": "ok",
-  "lastAttemptAt": "2026-11-28T17:46:43.825Z",
-  "lastSuccessAt": "2026-11-28T17:46:43.832Z",
+  "lastAttemptAt": "2026-11-29T07:58:23.386Z",
+  "lastSuccessAt": "2026-11-29T07:58:23.393Z",
   "lastError": null,
   "steps": {
     "pipeline": {
       "status": "ok",
-      "lastAttemptAt": "2026-11-28T17:46:43.832Z",
-      "lastSuccessAt": "2026-11-28T17:46:43.832Z",
+      "lastAttemptAt": "2026-11-29T07:58:23.392Z",
+      "lastSuccessAt": "2026-11-29T07:58:23.392Z",
       "lastError": null,
-      "dataAsOf": "2026-11-28T00:00:00.000Z",
+      "dataAsOf": "2026-11-29T00:00:00.000Z",
       "verifiedSkip": false
     }
   }
