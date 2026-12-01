@@ -169,6 +169,16 @@
       "inferred": false,
       "conditional": true,
       "observedAt": "2026-11-01T06:28:39.080Z"
+    },
+    "2026-12": {
+      "ratePct": 12,
+      "effectiveFrom": "2026-12-01",
+      "source": "sec_8k",
+      "documentUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+      "accession": "0001193125-26-462151",
+      "inferred": false,
+      "conditional": false,
+      "observedAt": "2026-12-01T02:44:38.643Z"
     }
   }
 }
