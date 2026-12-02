@@ -1,29 +1,29 @@
 {
   "id": "block_insight_daily",
   "status": "partial",
-  "lastAttemptAt": "2026-12-02T05:45:09.806Z",
+  "lastAttemptAt": "2026-12-02T06:49:45.723Z",
   "lastSuccessAt": "2026-11-18T17:59:07.484Z",
   "lastError": "marks: 68 open structure(s) missing mark/delivery for 2026-12-01 (e.g. ICE:BLOCK-254367)",
   "steps": {
     "option_oi": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-02T05:45:09.944Z",
-      "lastSuccessAt": "2026-12-02T05:45:09.944Z",
+      "lastAttemptAt": "2026-12-02T06:49:45.873Z",
+      "lastSuccessAt": "2026-12-02T06:49:45.873Z",
       "lastError": null,
       "dataAsOf": null,
       "verifiedSkip": true
     },
     "block_trades": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-02T05:45:11.154Z",
-      "lastSuccessAt": "2026-12-02T05:45:11.154Z",
+      "lastAttemptAt": "2026-12-02T06:49:47.084Z",
+      "lastSuccessAt": "2026-12-02T06:49:47.084Z",
       "lastError": null,
       "dataAsOf": "2026-11-30T00:00:00.000Z",
       "verifiedSkip": false
     },
     "marks": {
       "status": "failed",
-      "lastAttemptAt": "2026-12-02T05:45:11.370Z",
+      "lastAttemptAt": "2026-12-02T06:49:47.346Z",
       "lastSuccessAt": "2026-11-18T17:59:07.474Z",
       "lastError": "68 open structure(s) missing mark/delivery for 2026-12-01 (e.g. ICE:BLOCK-254367)",
       "dataAsOf": null,
