@@ -6938,6 +6938,23 @@ body {
   height: 520px;
 }
 
+/* 价格 + 三条分位轨道：每条轨道约 15% 高，低于 ~80px 时分位起伏就看不清 */
+.ap-chart {
+  height: 720px;
+}
+
+@media (max-width: 1024px) {
+  .ap-chart {
+    height: 640px;
+  }
+}
+
+@media (max-width: 640px) {
+  .ap-chart {
+    height: 560px;
+  }
+}
+
 .el-two-col {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -7045,6 +7062,52 @@ body {
 
 .el-intro strong {
   color: var(--text-primary);
+}
+
+/* 长篇说明默认折叠成一行「ⓘ 说明 · …」，展开后才是带强调边的说明框 */
+details.el-intro {
+  display: block;
+  padding: 0;
+  background: none;
+  border: 0;
+}
+
+details.el-intro > summary {
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 0;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+details.el-intro > summary::-webkit-details-marker {
+  display: none;
+}
+
+details.el-intro > summary:hover,
+details.el-intro > summary:focus-visible {
+  color: var(--text-primary);
+}
+
+details.el-intro[open] {
+  padding: 10px 14px;
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--accent-primary);
+  border-radius: var(--radius-xs);
+}
+
+details.el-intro[open] > summary {
+  margin-bottom: 6px;
+  color: var(--text-primary);
+}
+
+details.el-intro > * + * {
+  margin-top: 6px;
 }
 
 /* Module 2-D: each chart opens with its conclusion as a sentence */

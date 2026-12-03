@@ -21,7 +21,7 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="/style.css?v=20261127_naming">
+  <link rel="stylesheet" href="/style.css?v=20261203_ap_lowfocus">
   <link rel="stylesheet" href="/atelier.css?v=20261116_lv">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preload" as="image" href="/art/friedrich-monk-by-the-sea-thumb.jpg" crossorigin="anonymous">
@@ -377,8 +377,9 @@
     <section class="bento-card" id="module-mstr-financing">
       <div class="card-header">
         <div class="card-title-group">
-          <span class="card-module-tag">01-A MSTR FINANCING</span>
-          <h2>Strategy 融资压力：优先股锚定、持仓成本与官方披露</h2>
+          <span class="card-module-tag">01-A MSTR</span>
+          <h2>Strategy 融资压力</h2>
+          <span class="card-subtitle-inline">优先股锚定 · 持仓成本 · 官方披露</span>
         </div>
         <div class="view-switch timeframe-switch macro-tf-switch" id="mstr-timeframe-switch">
           <button class="switch-btn" data-range="3m">3M</button>
@@ -554,8 +555,8 @@
     <section class="bento-card" id="module-macro-chart">
       <div class="card-header">
         <div class="card-title-group">
-          <span class="card-module-tag">00 MACRO RATES &amp; LIQUIDITY</span>
-          <h2>美债收益率曲线与 Fed 净流动性</h2>
+          <span class="card-module-tag">01-B MACRO</span>
+          <h2>美债曲线 × Fed 净流动性</h2>
           <span class="data-freshness" id="macro-freshness">数据加载中</span>
         </div>
         <div class="view-switch timeframe-switch macro-tf-switch" id="macro-timeframe-switch">
@@ -674,9 +675,9 @@
     <section class="bento-card mcclellan-hero-card" id="module-crypto-mcclellan">
       <div class="card-header">
         <div class="card-title-group">
-          <span class="card-module-tag">01-B MARKET BREADTH</span>
-          <h2>加密麦克莱伦市场宽度振荡器 (Crypto McClellan Oscillator)</h2>
-          <span class="card-subtitle-inline">主流 Top 100 vs 链上 Meme · 比率调整 McClellan</span>
+          <span class="card-module-tag">01-C BREADTH</span>
+          <h2>加密麦克莱伦宽度</h2>
+          <span class="card-subtitle-inline">Top 100 vs 链上 Meme</span>
         </div>
         <div class="header-controls">
           <span class="tz-badge" id="mcclellan-update-time">更新中... (UTC 快照)</span>
@@ -872,9 +873,9 @@
     <section class="bento-card cdri-hero-card" id="module-cdri">
       <div class="card-header">
         <div class="card-title-group">
-          <span class="card-module-tag">COINGLASS CDRI</span>
-          <h2>加密衍生品风险指数 (CDRI)</h2>
-          <span class="card-subtitle-inline">全网杠杆负荷、爆仓脆弱度与多空博弈情绪综合雷达</span>
+          <span class="card-module-tag">01-D CDRI</span>
+          <h2>衍生品风险指数 CDRI</h2>
+          <span class="card-subtitle-inline">杠杆 · 爆仓脆弱度 · 多空情绪</span>
         </div>
         <div class="header-controls">
           <div class="cdri-live-badge-wrap">
@@ -1117,9 +1118,9 @@
     <section class="bento-card el-card" id="module-cycle-clock">
       <div class="card-header">
         <div class="card-title-group">
-          <span class="card-module-tag">CYCLE CLOCK</span>
+          <span class="card-module-tag">01-E CYCLE</span>
           <h2>周期时钟</h2>
-          <span class="card-subtitle-inline">距历史最高收盘多少天、跌了多少，与此前每一段 ≥ 40% 的回撤并排比较</span>
+          <span class="card-subtitle-inline">距高点天数与回撤 vs 历次 ≥40% 回撤</span>
         </div>
         <div class="header-controls">
           <div class="tp-header-badges">
@@ -1140,7 +1141,7 @@
 
         <div class="tp-chart-panel">
           <div class="tp-chart-header">
-            <div class="tp-chart-title"><span>各轮回撤路径：横轴为距高点天数，纵轴为较高点回撤（点击图例显示牛市中段回撤）</span></div>
+            <div class="tp-chart-title"><span>各轮回撤路径</span></div>
           </div>
           <p class="ln-headline" id="cc-headline">--</p>
           <div id="cc-echarts" class="el-chart el-chart-tall"></div>
@@ -1148,7 +1149,7 @@
 
         <div class="tp-chart-panel">
           <div class="tp-chart-header">
-            <div class="tp-chart-title"><span>≥ 40% 回撤阶段一览（收盘价口径）</span></div>
+            <div class="tp-chart-title"><span>≥40% 回撤一览 · 收盘价</span></div>
           </div>
           <div class="el-table-wrap">
             <table class="el-table">
@@ -1170,9 +1171,9 @@
     <section class="bento-card el-card" id="module-activity-pct">
       <div class="card-header">
         <div class="card-title-group">
-          <span class="card-module-tag">ACTIVITY PERCENTILES</span>
+          <span class="card-module-tag">01-F ACTIVITY</span>
           <h2>成交量、波动与持仓分位</h2>
-          <span class="card-subtitle-inline">三项各自与此前一年比较：市场是安静还是活跃</span>
+          <span class="card-subtitle-inline">各项 vs 前一年：安静还是活跃</span>
         </div>
         <div class="header-controls">
           <div class="tp-header-badges">
@@ -1198,15 +1199,19 @@
 
         <div class="tp-chart-panel">
           <div class="tp-chart-header">
-            <div class="tp-chart-title"><span>BTC 价格（阴影 = 低波动与低量同时出现）与三项分位</span></div>
+            <div class="tp-chart-title"><span>BTC 价格与三项分位 · 阴影 = 低波动 + 低量</span></div>
+            <div class="btn-group-segmented" id="ap-y-mode" role="group" aria-label="分位纵轴范围">
+              <button type="button" class="timeframe-btn active" data-ymax="100" aria-pressed="true" title="三条分位都显示 0–100">全幅</button>
+              <button type="button" class="timeframe-btn" data-ymax="40" aria-pressed="false" title="三条分位都只显示 0–40，看清是否进入 20 以下的低位带">聚焦低位</button>
+            </div>
           </div>
           <p class="ln-headline" id="ap-headline">--</p>
-          <div id="ap-echarts" class="el-chart el-chart-tall"></div>
+          <div id="ap-echarts" class="el-chart ap-chart"></div>
         </div>
 
         <div class="tp-chart-panel">
           <div class="tp-chart-header">
-            <div class="tp-chart-title"><span>历史上“低波动 + 低量”同时出现的时段，以及之后的表现</span></div>
+            <div class="tp-chart-title"><span>历次低波动 + 低量时段及其后表现</span></div>
           </div>
           <p class="ln-headline" id="ap-episode-note">--</p>
           <div class="el-table-wrap">
@@ -1232,9 +1237,9 @@
     <section class="bento-card term-premium-hero-card" id="module-term-premium">
       <div class="card-header">
         <div class="card-title-group">
-          <span class="card-module-tag">FUTURES BASIS &amp; TERM PREMIUM</span>
-          <h2>期现基差期限结构与期限溢价雷达</h2>
-          <span class="card-subtitle-inline">资金费率 / 当季 / 次季真实期限点、期限利差与套利评分</span>
+          <span class="card-module-tag">02-A BASIS</span>
+          <h2>基差期限结构与溢价</h2>
+          <span class="card-subtitle-inline">资金费 · 当季 · 次季 · 套利评分</span>
         </div>
         <div class="header-controls">
           <div class="tp-header-badges">
@@ -1253,7 +1258,7 @@
       </div>
 
       <div class="card-body">
-        <div class="el-intro">
+        <details class="el-intro"><summary>ⓘ 说明 · 期现套利此刻值不值得做</summary>
           <p><strong>观测目标：</strong>期现套利（买现货或 ETF + 卖季度交割合约，持有到交割锁定价差）此刻值不值得做——交割合约相对现货的年化溢价扣掉无风险利率后还剩多少、这份收益是否稳定、期限结构是否健康。基差高且稳定时套利资金流入，基差跌破美债时套利盘平仓，两者都会传导到现货与 ETF 资金流（见下方联动验证）。</p>
           <details class="el-glossary">
             <summary>符号说明：APR、0D / 当季 / 次季、90D、套利夏普等</summary>
@@ -1274,7 +1279,7 @@
               <dd>60% 套利夏普 + 25% 期限斜率 + 15% 近 30 天基差变化（权重为判断性设定，未经回测校准，分数只用于排序比较）；≥65 优质 / 45–65 合格 / 30–45 边际 / &lt;30 回避。</dd>
             </dl>
           </details>
-        </div>
+        </details>
 
         <div class="tp-main-layout">
           <!-- Left: Dual-Grid ECharts Panel (Approx 68%) -->
@@ -1284,7 +1289,7 @@
                 <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M3 3v18h18M7 16l4-4 4 4 6-6"/>
                 </svg>
-                <span>90D 基差走势、美债与机构门槛、套利评分与真实期限利差</span>
+                <span>90D 基差 · 美债门槛 · 套利评分 · 期限利差</span>
               </div>
               <div class="tp-chart-actions">
                 <div class="btn-group-segmented" id="tp-timeframe-selector">
@@ -1484,15 +1489,15 @@
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
                 <path d="M3 20h18M4 16c3-6 6-9 9-9s5 2 7 4"/>
               </svg>
-              <span>期限结构截面曲线 · Deribit 基差 vs 美债收益率（按剩余天数）</span>
+              <span>截面曲线：Deribit 基差 vs 美债</span>
             </div>
             <div class="tp-chart-actions">
               <span class="tz-badge" id="tc-asof">加载中...</span>
             </div>
           </div>
-          <div class="el-intro tc-intro">
+          <details class="el-intro tc-intro"><summary>ⓘ 说明 · 怎么读这条截面曲线</summary>
             <p><strong>怎么看：</strong>每个点是一个月度或季度合约，纵轴是持有到交割的年化基差，本质是<strong>“以 BTC 作抵押借入美元”的隐含市场利率</strong>；红色虚线是同期限美债收益率，两者之差（下方柱子）是加密期限溢价（粉色虚线 <code>+3.5pp</code> 为机构套利门槛）。<strong>注意与传统大宗商品的区别：</strong>BTC 无物理仓储成本与现货紧缺便利收益，不能套用商品“升水(Contango)看跌、贴水(Back)看涨”的库存逻辑——在 BTC 市场，<strong>高于美债的正向升水代表多头杠杆与套利资金良性运转</strong>；<strong>跌破美债或转入贴水往往对应暴跌去杠杆与套利盘拆仓抛压</strong>；仅当 <strong>0D 永续资金费率远高于远月基差（短端倒挂）</strong> 时，才构成短端多头过度拥挤的逆向警示。</p>
-          </div>
+          </details>
           <div class="tc-kpis" id="tc-kpis"></div>
           <div class="tp-legend-strip" id="tc-legend">
             <button class="tp-legend-btn active" data-tc="cmp7"><span class="legend-color-dot" style="background-color: #94a3b8;"></span><span>1 周前</span></button>
@@ -1516,9 +1521,9 @@
     <section class="bento-card el-card" id="module-etf-linkage">
       <div class="card-header">
         <div class="card-title-group">
-          <span class="card-module-tag">ETF × CARRY LINKAGE</span>
-          <h2>ETF 资金 × 套利资金联动验证</h2>
-          <span class="card-subtitle-inline">美国现货 ETF 周流入 vs CME 杠杆基金净空头 vs 基差超额收益</span>
+          <span class="card-module-tag">02-B ETF × CARRY</span>
+          <h2>ETF × 套利资金联动</h2>
+          <span class="card-subtitle-inline">ETF 流入 vs CME 净空头 vs 超额基差</span>
         </div>
         <div class="header-controls">
           <div class="tp-header-badges">
@@ -1532,7 +1537,7 @@
         <div class="el-status" id="el-status">正在拉取 CoinGlass ETF 流量、CFTC 持仓与 OI 数据…</div>
 
         <!-- What this section observes + symbol glossary -->
-        <div class="el-intro">
+        <details class="el-intro"><summary>ⓘ 说明 · ETF 流入里多少是套利、多少是方向性</summary>
           <p><strong>观测目标：</strong>美国现货 ETF 的净流入里，有多少只是期现套利的“多头腿”（买 ETF、同时在 CME 卖期货锁定基差），有多少是真正看多的方向性买盘。套利资金不承担价格风险，基差一旦收窄就会同时卖出 ETF、回补空头，所以它对价格的支撑是“借来的”。下方 ①–④ 是四项检验，⑤ 把累计流入拆成两部分，⑥ 补充离岸对冲持仓。</p>
           <details class="el-glossary">
             <summary>符号说明：β、R²、t、12 周滚动等</summary>
@@ -1557,7 +1562,7 @@
               <dd>基差低于美债的周里，ETF 流出且杠杆基金回补空头同时发生的比例，与其他周对比。</dd>
             </dl>
           </details>
-        </div>
+        </details>
 
         <!-- KPI tiles, in the same order as checks ①-⑤ -->
         <div class="el-kpi-grid">
@@ -1584,7 +1589,7 @@
         <div class="tp-chart-panel">
           <div class="tp-chart-header">
             <div class="tp-chart-title">
-              <span>① 对冲比例：ETF 周净流入 vs CME 杠杆基金净空头周变化（下图：12 周滚动 β / R²）</span>
+              <span>① 对冲比例：ETF 流入 vs CME 净空头 Δ · 下：12 周 β / R²</span>
             </div>
             <div class="tp-chart-actions">
               <div class="btn-group-segmented" id="el-unit-selector">
@@ -1600,14 +1605,14 @@
           <!-- ② Carry dependence -->
           <div class="tp-chart-panel">
             <div class="tp-chart-header">
-              <div class="tp-chart-title"><span>② 随基差变化：按超额基差高 / 低分组的散点与 β 拟合线</span></div>
+              <div class="tp-chart-title"><span>② 超额基差高 / 低分组的 β</span></div>
             </div>
             <div id="el-scatter-echarts" class="el-chart"></div>
           </div>
           <!-- ③ Lead-lag -->
           <div class="tp-chart-panel">
             <div class="tp-chart-header">
-              <div class="tp-chart-title"><span>③ 领先滞后：本周基差变化与第 t+k 周资金的相关系数</span></div>
+              <div class="tp-chart-title"><span>③ 领先滞后：基差 Δ vs t+k 周资金</span></div>
             </div>
             <div id="el-leadlag-echarts" class="el-chart"></div>
           </div>
@@ -1633,14 +1638,14 @@
           <!-- ⑤ Decomposition -->
           <div class="tp-chart-panel">
             <div class="tp-chart-header">
-              <div class="tp-chart-title"><span>⑤ 累计 ETF 流入拆分：CME 空头匹配（套利） vs 剩余（方向性）</span></div>
+              <div class="tp-chart-title"><span>⑤ 累计 ETF 流入：套利 vs 方向性</span></div>
             </div>
             <div id="el-decomp-echarts" class="el-chart"></div>
           </div>
           <!-- ⑥ Offshore hedge OI -->
           <div class="tp-chart-panel">
             <div class="tp-chart-header">
-              <div class="tp-chart-title"><span>⑥ 离岸对冲持仓：Binance 期货 OI + Deribit 期权 OI</span></div>
+              <div class="tp-chart-title"><span>⑥ 离岸对冲：Binance 期货 + Deribit 期权 OI</span></div>
               <div class="tp-chart-actions">
                 <div class="btn-group-segmented" id="el-oi-unit-selector">
                   <button class="timeframe-btn active" data-unit="usd">USD</button>
@@ -1666,9 +1671,9 @@
     <section class="bento-card el-card" id="module-leverage-norm">
       <div class="card-header">
         <div class="card-title-group">
-          <span class="card-module-tag">LEVERAGE NORMALIZATION</span>
+          <span class="card-module-tag">02-C LEVERAGE</span>
           <h2>杠杆与资金归一化</h2>
-          <span class="card-subtitle-inline">把随币价与交易所覆盖一起涨跌的美元总量，换算成可以跨周期比较的比例</span>
+          <span class="card-subtitle-inline">美元总量 ÷ 底数，跨周期可比</span>
         </div>
         <div class="header-controls">
           <div class="tp-header-badges">
@@ -1685,7 +1690,7 @@
       <div class="card-body el-body">
         <div class="el-status" id="ln-status">正在拉取 CoinGlass OI、资金费率与 ETF 成交额…</div>
 
-        <div class="el-intro">
+        <details class="el-intro"><summary>ⓘ 说明 · 为什么要除以底数</summary>
           <p><strong>为什么要归一化：</strong>美元口径的 OI、资金费与 ETF 流量会随币价和交易所覆盖范围一起放大缩小，直接比大小会把“币价跌了”误读成“有人平仓”，把“新纳入一家交易所”误读成“新增杠杆”。这里每个指标都除以它作用的底数：资金费 × 永续 OI 得到多头实际付出的美元；OI 同时按美元和按币计，差额就是币价的贡献；ETF 净流入除以成交额，区分新钱进入与单纯换手；期权 OI 除以期货 OI，看风险有多少以对冲形式持有。</p>
           <details class="el-glossary">
             <summary>口径说明：链式拼接、永续 OI、20 日窗口、90 日均值</summary>
@@ -1702,7 +1707,7 @@
               <dd>两边都按币计后相除。期权 OI 在每个季度交割前堆高、交割后骤降，单日比值会大幅跳动，结论用 90 日（一个季度周期）均值。</dd>
             </dl>
           </details>
-        </div>
+        </details>
 
         <div class="el-kpi-grid">
           <div class="el-kpi"><span class="el-kpi-lbl">① 30 日资金溢价</span><span class="el-kpi-val" id="ln-kpi-premium">--</span><span class="el-kpi-sub" id="ln-kpi-premium-sub">--</span></div>
@@ -1716,7 +1721,7 @@
         <!-- ① Funding premium -->
         <div class="tp-chart-panel">
           <div class="tp-chart-header">
-            <div class="tp-chart-title"><span>① 永续资金溢价：多头付给空头的美元（30 日滚动和）</span></div>
+            <div class="tp-chart-title"><span>① 资金溢价：多头付给空头 · 30 日和</span></div>
           </div>
           <p class="ln-headline" id="ln-headline-funding">--</p>
           <div id="ln-funding-echarts" class="el-chart"></div>
@@ -1725,7 +1730,7 @@
         <!-- ② OI in USD vs BTC + venue shares -->
         <div class="tp-chart-panel">
           <div class="tp-chart-header">
-            <div class="tp-chart-title"><span>② 期货 OI：美元口径 vs 按币计（下图：CME / Binance / Hyperliquid 份额）</span></div>
+            <div class="tp-chart-title"><span>② 期货 OI：美元 vs 按币 · 下：场所份额</span></div>
           </div>
           <p class="ln-headline" id="ln-headline-oi">--</p>
           <div id="ln-oi-echarts" class="el-chart el-chart-tall"></div>
@@ -1766,8 +1771,8 @@
       <section class="bento-card" id="module-atm-iv">
         <div class="card-header">
           <div class="card-title-group">
-            <span class="card-module-tag">01 ATM IV</span>
-            <h2>期限结构与极值研判</h2>
+            <span class="card-module-tag">03-A ATM IV</span>
+            <h2>ATM IV 期限结构</h2>
           </div>
           <div class="card-badge" id="iv-regime-badge">分析中...</div>
         </div>
@@ -1834,8 +1839,8 @@
       <section class="bento-card" id="module-iv-smile">
         <div class="card-header">
           <div class="card-title-group">
-            <span class="card-module-tag">04 SMILE</span>
-            <h2>行权价微笑偏度研判</h2>
+            <span class="card-module-tag">03-B SMILE</span>
+            <h2>IV 微笑偏度</h2>
           </div>
           <div class="card-badge badge-normal" id="smile-shape-badge">分析中...</div>
         </div>
@@ -1902,8 +1907,8 @@
       <section class="bento-card" id="module-25d-skew">
         <div class="card-header">
           <div class="card-title-group">
-            <span class="card-module-tag">05 25Δ SKEW</span>
-            <h2>期限结构与偏度情绪</h2>
+            <span class="card-module-tag">03-C 25Δ SKEW</span>
+            <h2>25Δ Skew 偏度情绪</h2>
           </div>
           <div class="card-badge badge-normal" id="skew-regime-badge">25D RR</div>
         </div>
@@ -1964,8 +1969,9 @@
     <section class="bento-card" id="module-gex">
       <div class="card-header">
         <div class="card-title-group">
-          <span class="card-module-tag">02 EXPIRY PINNING</span>
-          <h2>各交割期 Call/Put 磁吸墙与分期限钉盘分布 (Greeks.live 参照口径)</h2>
+          <span class="card-module-tag">03-D GEX</span>
+          <h2>GEX 交割期分布</h2>
+          <span class="card-subtitle-inline">Call / Put 墙 · 钉盘 · Greeks.live 口径</span>
         </div>
         <div class="view-switch">
           <button class="switch-btn active" id="btn-gex-focused">核心主力交割 (动态锁定)</button>
@@ -2022,7 +2028,7 @@
     <section class="bento-card" id="module-dealer-exposure">
       <div class="card-header">
         <div class="card-title-group">
-          <span class="card-module-tag">02B DEALER</span>
+          <span class="card-module-tag">03-E DEALER</span>
           <h2>做市商敞口 · 全链自算</h2>
         </div>
         <div class="card-badge badge-normal" id="dealer-regime-badge">分析中...</div>
@@ -2247,8 +2253,8 @@
     <section class="bento-card" id="module-block-trades">
       <div class="card-header">
         <div class="card-title-group">
-          <span class="card-module-tag">03 BLOCK TRADE</span>
-          <h2>巨鲸大单与机构冰山拆单智能雷达</h2>
+          <span class="card-module-tag">04-A BLOCKS</span>
+          <h2>巨鲸大单与冰山拆单</h2>
         </div>
         <div class="filter-controls">
           <div class="filter-group">
@@ -2341,7 +2347,7 @@
 
         <div class="tab-content" id="content-icebergs">
           <div class="iceberg-toolbar">
-            <div class="table-hint">💡 点击任意拆单行展开 Black-Scholes 希腊字母（Delta/Gamma/Vega/Theta）与看方向/看震荡深度穿透</div>
+            <div class="table-hint">▸ 点击行展开希腊字母与研判</div>
             <div class="view-switch iceberg-sort-switch" id="iceberg-sort-switch" role="group" aria-label="冰山拆单排序">
               <button class="switch-btn active" data-sort="latest" title="按该组最后一笔成交时间，新的在前">最新时间</button>
               <button class="switch-btn" data-sort="notional" title="按该组累计名义价值，大的在前">累计名义价值</button>
@@ -2365,7 +2371,7 @@
         </div>
 
         <div class="tab-content hidden" id="content-singles">
-          <div class="table-hint">💡 点击任意成交行展开 Black-Scholes 希腊字母（Delta/Gamma/Vega/Theta）与看方向/看震荡深度穿透</div>
+          <div class="table-hint">▸ 点击行展开希腊字母与研判</div>
           <div class="table-responsive">
             <table class="quant-table clickable-table" id="whale-table">
               <thead>
@@ -2416,7 +2422,7 @@
     <section class="bento-card" id="module-insight-flow">
       <div class="card-header">
         <div class="card-title-group">
-          <span class="card-module-tag">04B · FLOW BY HORIZON</span>
+          <span class="card-module-tag">04-B FLOW</span>
           <h2>期限资金流向与 OI 开平仓验证</h2>
         </div>
         <div class="view-switch" id="insight-weeks-switch" role="group" aria-label="统计窗口">
@@ -2453,7 +2459,7 @@
     <section class="bento-card" id="module-insight-strikes">
       <div class="card-header">
         <div class="card-title-group">
-          <span class="card-module-tag">04B · STRIKE MAP</span>
+          <span class="card-module-tag">04-B STRIKES</span>
           <h2>行权价热力图 · 目标区间与价位墙</h2>
         </div>
         <div class="view-switch" id="insight-type-switch" role="group" aria-label="期权类型">
@@ -2483,7 +2489,7 @@
     <section class="bento-card" id="module-insight-smart">
       <div class="card-header">
         <div class="card-title-group">
-          <span class="card-module-tag">04B · SMART MONEY</span>
+          <span class="card-module-tag">04-B SMART MONEY</span>
           <h2>聪明钱命中率与信号加权</h2>
         </div>
       </div>
@@ -2533,9 +2539,9 @@
     <section class="bento-card ssro-hero-card" id="module-flow-force">
       <div class="card-header">
         <div class="card-title-group">
-          <span class="card-module-tag">05 MARKET FORCE &amp; STABLECOIN LIQUIDITY</span>
-          <h2>BTC 主导力量雷达：期货 / 现货 × 亚太 / 欧美</h2>
-          <span class="card-subtitle-inline">Coinbase BTC-USD K线 + 主导力量副图 (同轴联动) • 六场所 BVC 净主动量 • 盘口深度加权去刷量</span>
+          <span class="card-module-tag">05-A MARKET FORCE</span>
+          <h2>BTC 主导力量</h2>
+          <span class="card-subtitle-inline">期货 / 现货 × 亚太 / 欧美 · 六场所净主动量</span>
         </div>
         <div class="header-controls">
           <div class="view-switch timeframe-switch" id="flow-tf-switch" title="同时切换 TradingView 图表与主导力量指标的周期">
@@ -2630,9 +2636,9 @@
     <section class="bento-card ssro-hero-card" id="module-ssro-chart">
       <div class="card-header">
         <div class="card-title-group">
-          <span class="card-module-tag">05B STABLECOIN &amp; MACRO LIQUIDITY</span>
-          <h2>稳定币供应比率震荡指标 (SSRO)</h2>
-          <span class="card-subtitle-inline">TradingView STABLE.C 实时市值 • 全网宏观流动性 Z-Score 确界 • 日线</span>
+          <span class="card-module-tag">05-B SSRO</span>
+          <h2>稳定币供应比率 SSRO</h2>
+          <span class="card-subtitle-inline">STABLE.C 市值 · Z-Score · 日线</span>
         </div>
         <div class="header-controls">
           <div class="view-switch timeframe-switch" id="ssro-timeframe-switch">
@@ -2708,9 +2714,9 @@
     <section class="bento-card cb-hero-card" id="module-coinbase-liquidity">
       <div class="card-header">
         <div class="card-title-group">
-          <span class="card-module-tag">05 COINBASE MICRO-LIQUIDITY &amp; DEPTH</span>
-          <h2>Coinbase BTC 订单簿多阶深度与微观流动性雷达</h2>
-          <span class="card-subtitle-inline">Amberdata 阶梯深度模型 • 买卖盘失衡度 • 真实大单滑点模拟 • 90天滚动分位数</span>
+          <span class="card-module-tag">06 DEPTH</span>
+          <h2>Coinbase 订单簿深度</h2>
+          <span class="card-subtitle-inline">阶梯深度 · 买卖失衡 · 大单滑点 · 90 日分位</span>
         </div>
         <div class="header-controls">
           <div class="tp-header-badges">
@@ -2737,7 +2743,7 @@
                     <line x1="12" y1="12" x2="17" y2="12"></line>
                     <line x1="7" y1="16" x2="12" y2="16"></line>
                   </svg>
-                  <span>多层阶梯双向挂单深度与买单占比 (Butterfly Depth Profile)</span>
+                  <span>阶梯深度与买单占比</span>
                 </div>
                 <div class="cb-chart-legend-badge">
                   <span class="cb-leg-item"><span class="legend-color-dot" style="background:#10b981;"></span>买盘深度 ($M)</span>
@@ -2758,7 +2764,7 @@
                     <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
                     <polyline points="17 6 23 6 23 12"></polyline>
                   </svg>
-                  <span>Coinbase 机构大单真实执行滑点模拟曲线 (Simulated Slippage Impact)</span>
+                  <span>大单滑点模拟</span>
                 </div>
                 <div class="cb-chart-legend-badge">
                   <span class="cb-leg-item"><span class="legend-color-dot" style="background:#10b981;"></span>市价买入滑点 (Lifting Asks)</span>
@@ -2883,7 +2889,7 @@
                 <path d="M3 3v18h18"></path>
                 <polyline points="7 14 11 10 14 13 20 7"></polyline>
               </svg>
-              <span>流动性历史档案 · 10 / 50 / 100 bps 深度与韧性评分</span>
+              <span>历史深度 · 10 / 50 / 100 bps · 韧性</span>
             </div>
             <div class="view-switch timeframe-switch" id="cb-history-range">
               <button class="switch-btn" data-range="7d">7D</button>
@@ -2911,8 +2917,8 @@
       <div class="card-header">
         <div class="card-title-group">
           <span class="card-module-tag gold-tag">GOLD &amp; BITCOIN CORRELATION</span>
-          <h2>金/BTC 比率与宏观相关性矩阵</h2>
-          <span class="card-subtitle-inline">XAU/BTC 相对估值、30 天滚动皮尔逊相关性与全球黄金市值渗透率</span>
+          <h2>金 / BTC 比率与相关性</h2>
+          <span class="card-subtitle-inline">相对估值 · 30 日相关 · 黄金市值渗透率</span>
         </div>
         <div class="header-controls">
           <div class="tp-header-badges">
@@ -2993,7 +2999,7 @@
                 <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M3 3v18h18M7 16l4-4 4 4 6-6"/>
                 </svg>
-                <span>BTC/Gold 比率走势与 30 天滚动皮尔逊相关系数波动</span>
+                <span>BTC/Gold 比率 · 30 日相关</span>
               </div>
               <div class="tp-chart-actions">
                 <div class="btn-group-segmented" id="gold-timeframe-selector">
@@ -3091,7 +3097,7 @@
         <section class="bento-card wave-hero-card" id="module-wave-radar">
           <div class="card-header">
             <div class="card-title-group">
-              <span class="card-module-tag">08 ELLIOTT WAVE THEORY &amp; LIU YUDONG RADAR</span>
+              <span class="card-module-tag">08 WAVE</span>
               <h2>艾略特波浪评估引擎</h2>
             </div>
             <button class="chart-tool-btn wave-guide-btn" id="btn-wave-guide" type="button" title="Module 8 功能与操作说明">使用说明</button>
@@ -3655,7 +3661,7 @@
   <!-- Module 8 的 lightweight-charts / wave_engine / wave_ui 由 app.js 在首次进入该模块时按需加载 -->
   <!-- mcclellan_structure 必须先于 app.js：Module 1-B 结构宽度面板由 app.js 调用其 window 全局 -->
   <script src="/mcclellan_structure.js"></script>
-  <script src="/app.js?v=20261127_naming"></script>
+  <script src="/app.js?v=20261203_ap_lowfocus"></script>
   <!-- Strategy 官方披露账本面板：独立加载，不影响既有渲染管线 -->
   <script src="/mstr_disclosures_ui.js?v=20261111_1" defer></script>
 </body>

@@ -263,6 +263,7 @@ function reloadAllChartsForTheme() {
     renderLeverageNorm();
   }
   if (typeof renderCycleState === 'function' && typeof rawCycleState !== 'undefined' && rawCycleState) {
+    saveApZoomWindows();
     [ccChartInstance, apChartInstance].forEach(ch => { if (ch) { try { ch.dispose(); } catch (e) {} } });
     ccChartInstance = null;
     apChartInstance = null;
@@ -6063,6 +6064,19 @@ let ccChartInstance = null;
 let apChartInstance = null;
 let apRange = '1825';
 let apZoomReset = false;
+let apTimeWindow = null; // kept across notMerge re-renders and the dispose on theme switch
+let apYMax = 100; // 100 = full range; 40 = focus on the low band (threshold 20)
+
+const AP_PERCENTILE_TRACKS = [
+  { name: '成交量分位', field: 'pVolume', dark: '#38bdf8', light: '#0369a1', titleTop: '31%', top: '35%' },
+  { name: 'ATR% 分位', field: 'pAtr', dark: '#a78bfa', light: '#6d28d9', titleTop: '51%', top: '55%' },
+  { name: '期货 OI 分位', field: 'pOi', dark: '#f59e0b', light: '#92400e', titleTop: '71%', top: '75%' }
+];
+
+function saveApZoomWindows() {
+  const kept = keptZoomWindow(apChartInstance);
+  if (kept) apTimeWindow = kept;
+}
 
 const CC_KIND_LABEL = { cycle_bear: '周期熊市', correction: '牛市中段回撤', undetermined: '未满一年' };
 const AP_REGIME_LABEL = { bear_aged: '熊市 · 距高点满一年', bear_young: '熊市 · 距高点不满一年', not_bear: '非熊市' };
@@ -6300,27 +6314,39 @@ function renderApChart() {
   const colors = getChartThemeColors();
   const common = elAxisCommon(colors);
   const dates = rows.map(r => r.date);
-  const win = (!apZoomReset && keptZoomWindow(apChartInstance)) || recentDaysZoomWindow(rows, apRange);
+  saveApZoomWindows();
+  const win = (!apZoomReset && apTimeWindow) || recentDaysZoomWindow(rows, apRange);
   const low = d.activity.lowThreshold ?? 20;
   const eps = d.activity.episodes || [];
-  const pctLine = (name, field, color) => ({
-    name, type: 'line', xAxisIndex: 1, yAxisIndex: 1, showSymbol: false, connectNulls: false,
-    data: rows.map(r => r[field]), lineStyle: { width: 1.4, color }, itemStyle: { color }
+  const episodeBands = eps.map(e => [{ xAxis: e.start }, { xAxis: e.end }]);
+  // A track whose data starts well after the others (OI) says where it begins
+  const firstDates = AP_PERCENTILE_TRACKS.map(t => rows.find(r => r[t.field] != null)?.date);
+  const earliest = firstDates.filter(Boolean).sort()[0];
+  const tracks = AP_PERCENTILE_TRACKS.map((track, index) => {
+    const first = firstDates[index];
+    const late = first && earliest && Date.parse(first) - Date.parse(earliest) > 180 * 86400000;
+    return { ...track, axis: index + 1, color: colors.isLight ? track.light : track.dark, label: late ? `${track.name} · 始于 ${first.slice(0, 7)}` : track.name };
+  });
+  const gridSide = { left: 49, right: 24 };
+  const trackHeight = '15%';
+  const trackTitle = (text, top, color) => ({
+    text, left: gridSide.left, top, padding: 0, textStyle: { color, fontSize: 12, fontWeight: 600 }
   });
   apChartInstance.setOption({
     backgroundColor: 'transparent',
     animation: false,
+    title: [trackTitle('BTC 收盘 · USD（对数）', '1%', colors.textSecondary),
+      ...tracks.map(track => trackTitle(track.label, track.titleTop, track.color))],
     grid: [
-      { left: 64, right: 28, top: 30, height: '40%' },
-      { left: 64, right: 28, top: '56%', height: '30%' }
+      { ...gridSide, top: '6%', height: '24%' },
+      ...tracks.map(track => ({ ...gridSide, top: track.top, height: trackHeight }))
     ],
-    dataZoom: [timeZoomSlider(colors, { xAxisIndex: [0, 1], win })],
-    legend: { top: 0, textStyle: { color: colors.textSecondary, fontSize: 11 }, data: ['BTC 收盘', '成交量分位', 'ATR% 分位', '期货 OI 分位'] },
+    dataZoom: [timeZoomSlider(colors, { xAxisIndex: [0, ...tracks.map(track => track.axis)], win })],
     axisPointer: { link: [{ xAxisIndex: 'all' }] },
     tooltip: {
       ...elTooltipBase(colors),
       formatter: params => {
-        const r = rows[params[0].dataIndex];
+        const r = rows[params[0]?.dataIndex];
         if (!r) return '';
         const p = v => (v == null ? '--' : Math.round(v));
         return `<div style="font-weight:600;margin-bottom:4px;">${r.date}</div>
@@ -6330,30 +6356,31 @@ function renderApChart() {
           <div>期货 OI ${elFmtBtc(r.oiBtc, false)} · 分位 <b>${p(r.pOi)}</b></div>`;
       }
     },
-    xAxis: [
-      { type: 'category', gridIndex: 0, data: dates, ...common, axisLabel: { show: false }, splitLine: { show: false } },
-      { type: 'category', gridIndex: 1, data: dates, ...common, splitLine: { show: false } }
-    ],
+    xAxis: [0, ...tracks.map(track => track.axis)].map(gridIndex => ({
+      type: 'category', gridIndex, data: dates, ...common, splitLine: { show: false },
+      axisLabel: { ...common.axisLabel, show: gridIndex === tracks.length, hideOverlap: true }
+    })),
     yAxis: [
-      { type: 'log', gridIndex: 0, min: 'dataMin', max: 'dataMax', ...common, axisLabel: { ...common.axisLabel, formatter: v => (v >= 1000 ? `$${Math.round(v / 1000)}k` : `$${v}`) } },
-      { type: 'value', gridIndex: 1, min: 0, max: 100, interval: 20, ...common }
+      { type: 'log', gridIndex: 0, min: 'dataMin', max: 'dataMax', ...common, axisLabel: { ...common.axisLabel, formatter: v => (v >= 1000 ? `$${Math.round(v / 1000)}k` : `$${Math.round(v)}`) } },
+      ...tracks.map(track => ({ type: 'value', gridIndex: track.axis, min: 0, max: apYMax, interval: apYMax / 5, ...common }))
     ],
     series: [
       {
         name: 'BTC 收盘', type: 'line', xAxisIndex: 0, yAxisIndex: 0, showSymbol: false,
         data: rows.map(r => r.close), lineStyle: { width: 1.4, color: colors.textSecondary }, itemStyle: { color: colors.textSecondary },
+        markArea: { silent: true, itemStyle: { color: 'rgba(34, 211, 238, 0.16)' }, data: episodeBands }
+      },
+      ...tracks.map(({ name, field, axis, color }) => ({
+        name, type: 'line', xAxisIndex: axis, yAxisIndex: axis, showSymbol: false, connectNulls: false,
+        data: rows.map(row => row[field]), lineStyle: { width: 1.4, color }, itemStyle: { color },
+        // Same episode columns as the price panel, fainter, so each track lines up with them;
+        // the 0–low band only on volume and ATR, the two inputs of the episode rule
         markArea: {
           silent: true,
-          itemStyle: { color: 'rgba(34, 211, 238, 0.16)' },
-          data: eps.map(e => [{ xAxis: e.start }, { xAxis: e.end }])
+          itemStyle: { color: 'rgba(34, 211, 238, 0.08)' },
+          data: [...episodeBands, ...(field === 'pOi' ? [] : [[{ yAxis: 0 }, { yAxis: low }]])]
         }
-      },
-      {
-        ...pctLine('成交量分位', 'pVolume', '#38bdf8'),
-        markArea: { silent: true, itemStyle: { color: 'rgba(34, 211, 238, 0.08)' }, data: [[{ yAxis: 0 }, { yAxis: low }]] }
-      },
-      pctLine('ATR% 分位', 'pAtr', '#a78bfa'),
-      pctLine('期货 OI 分位', 'pOi', '#f59e0b')
+      }))
     ]
   }, true);
 }
@@ -6363,6 +6390,20 @@ function resizeCycleStateCharts() {
 }
 
 function initCycleStateEvents() {
+  const yMode = document.getElementById('ap-y-mode');
+  if (yMode) {
+    yMode.addEventListener('click', e => {
+      const btn = e.target.closest('.timeframe-btn');
+      const yMax = Number(btn?.dataset.ymax);
+      if (!yMax || yMax === apYMax) return;
+      apYMax = yMax;
+      yMode.querySelectorAll('.timeframe-btn').forEach(b => {
+        b.classList.toggle('active', b === btn);
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      renderApChart();
+    });
+  }
   const seg = document.getElementById('ap-range-selector');
   if (seg) {
     seg.addEventListener('click', e => {

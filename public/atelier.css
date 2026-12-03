@@ -2783,6 +2783,35 @@ body {
   white-space: nowrap;
 }
 
+/* 卡片表头：标题、副标题各自整块不断行；放不下时控件整体换到下一行，而不是把标题挤成两行 */
+.card-header {
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+
+.card-title-group {
+  min-width: 0;
+  flex-wrap: wrap;
+  row-gap: 4px;
+}
+
+.card-header h2,
+.card-subtitle-inline {
+  white-space: nowrap;
+}
+
+.card-subtitle-inline {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 640px) {
+  .card-header h2,
+  .card-subtitle-inline {
+    white-space: normal;
+  }
+}
+
 /* KPI 瓷砖：副标题由单行省略改为最多两行，悬停可看全文（atelier.js 自动补 title） */
 .m-sub {
   white-space: normal;
