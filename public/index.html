@@ -21,7 +21,7 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="/style.css?v=20261203_ap_lowfocus">
+  <link rel="stylesheet" href="/style.css?v=20261205_wave_demo">
   <link rel="stylesheet" href="/atelier.css?v=20261116_lv">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preload" as="image" href="/art/friedrich-monk-by-the-sea-thumb.jpg" crossorigin="anonymous">
@@ -3193,7 +3193,7 @@
 
   <!-- Module 8 使用说明 -->
   <div class="modal-backdrop" id="wave-guide-backdrop" aria-hidden="true">
-    <div class="modal-card wave-guide-card" role="dialog" aria-modal="true" aria-labelledby="wave-guide-title">
+    <div class="modal-card wave-guide-card demo-on" role="dialog" aria-modal="true" aria-labelledby="wave-guide-title">
       <div class="modal-header">
         <div class="modal-title-wrap">
           <div class="modal-title-top">
@@ -3204,7 +3204,8 @@
         <button class="modal-close-btn" id="btn-wave-guide-close" aria-label="关闭">&times;</button>
       </div>
       <div class="wave-guide-tabs" role="tablist">
-        <button class="wave-guide-tab active" data-guide="start" role="tab">快速开始</button>
+        <button class="wave-guide-tab active" data-guide="demo" role="tab">动画演示</button>
+        <button class="wave-guide-tab" data-guide="start" role="tab">快速开始</button>
         <button class="wave-guide-tab" data-guide="draw" role="tab">画浪</button>
         <button class="wave-guide-tab" data-guide="read" role="tab">读评估</button>
         <button class="wave-guide-tab" data-guide="alt" role="tab">更可能的浪型</button>
@@ -3213,7 +3214,12 @@
       </div>
       <div class="modal-body wave-guide-body">
 
-        <section class="wave-guide-pane active" data-guide="start">
+        <section class="wave-guide-pane active" data-guide="demo">
+          <!-- wave_guide_demo.js 在首次打开时按需加载并挂载到这里 -->
+          <div id="wave-guide-demo" class="wgd-host"></div>
+        </section>
+
+        <section class="wave-guide-pane" data-guide="start">
           <ol class="wave-guide-steps">
             <li><b>选标的与周期</b>：BTC / ETH，15m / 1H / 4H。</li>
             <li><b>选画浪工具</b>，在图上从起点 0 开始依次点击各浪端点。点会自动吸附到该K线的最高 / 最低价。</li>
