@@ -1804,12 +1804,38 @@ self.onmessage = function (e) {
       });
     }
 
-    // 使用说明
+    // 使用说明: 默认打开「动画演示」(wave_guide_demo.js 首次打开时按需加载)，其余分页为文字说明
     const guide = document.getElementById('wave-guide-backdrop');
-    const setGuide = open => {
+    const guideCard = guide && guide.querySelector('.wave-guide-card');
+    const demoHost = document.getElementById('wave-guide-demo');
+    let demoLoading = null;
+    const demoShown = () => !!(guide && demoHost && guide.classList.contains('open') && guide.querySelector('.wave-guide-tab.active[data-guide="demo"]'));
+    const loadDemo = () => {
+      if (window.WaveGuideDemo) return Promise.resolve(window.WaveGuideDemo);
+      if (!demoLoading) {
+        demoLoading = new Promise((resolve, reject) => {
+          const s = document.createElement('script');
+          s.src = '/wave_guide_demo.js';
+          s.onload = () => (window.WaveGuideDemo ? resolve(window.WaveGuideDemo) : reject(new Error('演示脚本未就绪')));
+          s.onerror = () => reject(new Error('演示脚本加载失败'));
+          document.head.appendChild(s);
+        }).catch(err => { demoLoading = null; throw err; });
+      }
+      return demoLoading;
+    };
+    let setGuide = () => {};
+    /** 演示页可见时播放 (restart: 新打开弹窗且上次已播完则重播)，否则暂停 */
+    const syncDemo = restart => {
+      if (!demoShown()) { if (window.WaveGuideDemo) window.WaveGuideDemo.pause(); return; }
+      loadDemo()
+        .then(d => { if (demoShown()) d.open(demoHost, { restart, onExit: () => setGuide(false) }); })
+        .catch(() => { demoHost.innerHTML = '<p class="wave-guide-note">演示加载失败，请看其它分页的文字说明。</p>'; });
+    };
+    setGuide = open => {
       if (!guide) return;
       guide.classList.toggle('open', open);
       guide.setAttribute('aria-hidden', open ? 'false' : 'true');
+      syncDemo(open);
     };
     const guideBtn = document.getElementById('btn-wave-guide');
     if (guideBtn) guideBtn.addEventListener('click', () => setGuide(true));
@@ -1821,11 +1847,18 @@ self.onmessage = function (e) {
         const k = tab.dataset.guide;
         guide.querySelectorAll('.wave-guide-tab').forEach(t => t.classList.toggle('active', t === tab));
         guide.querySelectorAll('.wave-guide-pane').forEach(p => p.classList.toggle('active', p.dataset.guide === k));
+        if (guideCard) guideCard.classList.toggle('demo-on', k === 'demo');
+        syncDemo(false);
       }));
     }
 
     window.addEventListener('keydown', e => {
-      if (guide && guide.classList.contains('open')) { if (e.key === 'Escape') setGuide(false); return; }
+      if (guide && guide.classList.contains('open')) {
+        if (e.key === 'Escape') setGuide(false);
+        else if (demoShown() && window.WaveGuideDemo && !/INPUT|TEXTAREA|SELECT/.test((e.target && e.target.tagName) || '') &&
+          window.WaveGuideDemo.key(e)) e.preventDefault();
+        return;
+      }
       if (!waveViewVisible()) return;
       const tag = (e.target && e.target.tagName) || '';
       if (/INPUT|TEXTAREA|SELECT/.test(tag)) return;

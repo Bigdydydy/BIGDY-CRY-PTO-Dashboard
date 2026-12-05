@@ -430,9 +430,13 @@ describe('HTTP Server Lifecycle & Security Endpoints', () => {
           const body = await resp.json();
           assert.equal(body.code, 0);
           assert.ok(body.summary, 'summary object must exist');
-          assert.ok(typeof body.summary.currentBtc === 'number' && body.summary.currentBtc > 50000);
-          assert.ok(typeof body.summary.mstrProfitMultiplier === 'number');
           assert.ok(Array.isArray(body.points) && body.points.length > 0);
+          // The price moves with the market (the daily snapshot can sit anywhere),
+          // so no fixed floor: it must be a positive number and agree with the
+          // latest point, whether it came from the dataset or the real-time spot.
+          assert.ok(Number.isFinite(body.summary.currentBtc) && body.summary.currentBtc > 0, 'currentBtc must be a positive number');
+          assert.equal(body.summary.currentBtc, body.points.at(-1).btcPrice, 'currentBtc must match the latest point');
+          assert.ok(typeof body.summary.mstrProfitMultiplier === 'number');
         } finally {
           server.close(resolve);
         }
