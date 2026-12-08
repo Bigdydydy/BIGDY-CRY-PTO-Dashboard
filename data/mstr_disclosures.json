@@ -8,6 +8,17 @@
   "announcements": [],
   "filings": [
     {
+      "id": "sec:0001193125-26-488929",
+      "accession": "0001193125-26-488929",
+      "form": "8-K",
+      "filedOn": "2026-12-07",
+      "acceptedAt": "2026-12-07T13:00:16.000Z",
+      "documentUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm",
+      "source": "sec_submissions",
+      "status": "contents_not_verified",
+      "isAmendment": false
+    },
+    {
       "id": "sec:0001193125-26-480940",
       "accession": "0001193125-26-480940",
       "form": "8-K",
@@ -3112,22 +3123,22 @@
   ],
   "evidence": {},
   "mnav": {
-    "computedAt": "2026-12-07T08:39:16.961Z",
-    "priceAsOf": "2026-12-07T08:39:16.058Z",
-    "mstrPriceUsd": 64.4000015258789,
-    "btcPriceUsd": 48413.71,
+    "computedAt": "2026-12-08T02:22:45.379Z",
+    "priceAsOf": "2026-12-08T02:22:45.190Z",
+    "mstrPriceUsd": 65.06999969482422,
+    "btcPriceUsd": 47048.79,
     "btcSource": "coinbase",
     "mstrSource": "yahoo",
     "capitalSource": "sec",
-    "capitalAsOf": "2026-11-29",
+    "capitalAsOf": "2026-12-06",
     "result": {
-      "mnav": 1.0464,
-      "netBtcUsd": 26699347731,
-      "netBtcBtc": 551483.2003,
-      "netBpsUsd": 61.54,
-      "fdso": 433818835,
-      "usdAssetsUsd": 4520600000,
-      "claimsUsd": 19093940044,
+      "mnav": 1.1028,
+      "netBtcUsd": 25855493526,
+      "netBtcBtc": 549546.4076,
+      "netBpsUsd": 59.01,
+      "fdso": 438190206,
+      "usdAssetsUsd": 4513500000,
+      "claimsUsd": 18790624344,
       "methodologyVersion": "2026-07-23",
       "itmConverts": [],
       "otmConverts": [
@@ -3141,16 +3152,16 @@
       "strkItm": false,
       "strkConversionPrice": 1000.0531,
       "fdsoBreakdown": {
-        "basic": 429850017,
+        "basic": 434221388,
         "options": 3106115,
         "rsu": 862703,
         "converts": 0,
         "strk": 0
       },
       "inputs": {
-        "mstrPriceUsd": 64.4000015258789,
-        "btcPriceUsd": 48413.71,
-        "capitalAsOf": "2026-11-29"
+        "mstrPriceUsd": 65.06999969482422,
+        "btcPriceUsd": 47048.79,
+        "capitalAsOf": "2026-12-06"
       },
       "issues": []
     },
@@ -3159,53 +3170,53 @@
   "dataHealth": {
     "sources": {
       "mstr_official_ledger": {
-        "lastAttemptAt": "2026-12-07T08:39:16.961Z",
+        "lastAttemptAt": "2026-12-08T02:22:45.379Z",
         "lastSuccessAt": null,
         "dataAsOf": null,
         "asOfKind": null,
         "source": "disk",
         "lastError": "HTTP 403",
-        "consecutiveFailures": 112,
+        "consecutiveFailures": 113,
         "issues": [],
         "available": false
       },
       "mstr_official_shares": {
-        "lastAttemptAt": "2026-12-07T08:39:16.961Z",
+        "lastAttemptAt": "2026-12-08T02:22:45.379Z",
         "lastSuccessAt": null,
         "dataAsOf": null,
         "asOfKind": null,
         "source": "disk",
         "lastError": "HTTP 403",
-        "consecutiveFailures": 112,
+        "consecutiveFailures": 113,
         "issues": [],
         "available": false
       },
       "mstr_official_capital": {
-        "lastAttemptAt": "2026-12-07T08:39:16.961Z",
+        "lastAttemptAt": "2026-12-08T02:22:45.379Z",
         "lastSuccessAt": null,
         "dataAsOf": null,
         "asOfKind": null,
         "source": "disk",
         "lastError": "HTTP 403",
-        "consecutiveFailures": 112,
+        "consecutiveFailures": 113,
         "issues": [],
         "available": false
       },
       "mstr_official_press": {
-        "lastAttemptAt": "2026-12-07T08:39:16.961Z",
+        "lastAttemptAt": "2026-12-08T02:22:45.379Z",
         "lastSuccessAt": null,
         "dataAsOf": null,
         "asOfKind": null,
         "source": "disk",
         "lastError": "HTTP 403",
-        "consecutiveFailures": 112,
+        "consecutiveFailures": 113,
         "issues": [],
         "available": false
       },
       "mstr_sec_index": {
-        "lastAttemptAt": "2026-12-07T08:39:16.961Z",
-        "lastSuccessAt": "2026-12-07T08:39:16.961Z",
-        "dataAsOf": "2026-12-07T08:39:16.961Z",
+        "lastAttemptAt": "2026-12-08T02:22:45.379Z",
+        "lastSuccessAt": "2026-12-08T02:22:45.379Z",
+        "dataAsOf": "2026-12-08T02:22:45.379Z",
         "asOfKind": "received",
         "source": "https://data.sec.gov/submissions/CIK0001050446.json",
         "lastError": null,
@@ -3214,9 +3225,9 @@
         "available": true
       },
       "mstr_mnav_inputs": {
-        "lastAttemptAt": "2026-12-07T08:39:16.961Z",
-        "lastSuccessAt": "2026-12-07T08:39:16.961Z",
-        "dataAsOf": "2026-12-07T08:39:16.961Z",
+        "lastAttemptAt": "2026-12-08T02:22:45.379Z",
+        "lastSuccessAt": "2026-12-08T02:22:45.379Z",
+        "dataAsOf": "2026-12-08T02:22:45.379Z",
         "asOfKind": "received",
         "source": "yahoo+coinbase",
         "lastError": null,
@@ -3225,9 +3236,9 @@
         "available": true
       },
       "mstr_sec_filings": {
-        "lastAttemptAt": "2026-12-07T08:39:16.961Z",
-        "lastSuccessAt": "2026-12-07T08:39:16.961Z",
-        "dataAsOf": "2026-12-07T08:39:16.961Z",
+        "lastAttemptAt": "2026-12-08T02:22:45.379Z",
+        "lastSuccessAt": "2026-12-08T02:22:45.379Z",
+        "dataAsOf": "2026-12-08T02:22:45.379Z",
         "asOfKind": "received",
         "source": "https://data.sec.gov/submissions/CIK0001050446.json",
         "lastError": null,
@@ -3239,8 +3250,8 @@
       }
     }
   },
-  "lastAttemptAt": "2026-12-07T08:39:16.961Z",
-  "lastCompletedAt": "2026-12-07T08:39:17.357Z",
+  "lastAttemptAt": "2026-12-08T02:22:45.379Z",
+  "lastCompletedAt": "2026-12-08T02:22:46.897Z",
   "secDocs": {
     "0001193125-26-424688": {
       "accession": "0001193125-26-424688",
@@ -4805,10 +4816,58 @@
         }
       ],
       "issues": []
+    },
+    "0001193125-26-488929": {
+      "accession": "0001193125-26-488929",
+      "filedOn": "2026-12-07",
+      "documentUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm",
+      "sha256": "14f899e44e9090713310327e5fee711926e54c3e7f6be40276650b6e2fa1a15d",
+      "parserVersion": 1,
+      "holdings": [
+        {
+          "asOf": "2026-12-06",
+          "holdingsBtc": 853000,
+          "aggregateCostUsd": 64320000000,
+          "averageCostUsd": 75409
+        }
+      ],
+      "usd": {
+        "asOf": "2026-12-06",
+        "usdReserveUsd": 3700000000,
+        "usdCashUsd": 813500000
+      },
+      "strcRate": null,
+      "flows": [
+        {
+          "kind": "atm",
+          "periodStart": "2026-11-30",
+          "periodEnd": "2026-12-06",
+          "shares": {
+            "STRF": 0,
+            "STRC": 0,
+            "STRK": 0,
+            "STRD": 0,
+            "MSTR": 4371371
+          }
+        },
+        {
+          "kind": "repurchase",
+          "periodStart": "2026-11-30",
+          "periodEnd": "2026-12-06",
+          "shares": {
+            "STRF": 0,
+            "STRC": 3033157,
+            "STRK": 0,
+            "STRD": 0,
+            "MSTR": 0
+          }
+        }
+      ],
+      "issues": []
     }
   },
   "secXbrl": {
-    "fetchedAt": "2026-12-06T20:44:43.927Z",
+    "fetchedAt": "2026-12-08T02:22:45.379Z",
     "longTermDebt": {
       "value": 6715414000,
       "periodEnd": "2026-09-30",
