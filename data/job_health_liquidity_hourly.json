@@ -1,16 +1,16 @@
 {
   "id": "liquidity_hourly",
   "status": "ok",
-  "lastAttemptAt": "2026-12-09T09:00:47.905Z",
-  "lastSuccessAt": "2026-12-09T09:01:18.658Z",
+  "lastAttemptAt": "2026-12-09T10:00:54.720Z",
+  "lastSuccessAt": "2026-12-09T10:01:25.532Z",
   "lastError": null,
   "steps": {
     "samples": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-09T09:01:18.654Z",
-      "lastSuccessAt": "2026-12-09T09:01:18.654Z",
+      "lastAttemptAt": "2026-12-09T10:01:25.529Z",
+      "lastSuccessAt": "2026-12-09T10:01:25.529Z",
       "lastError": null,
-      "dataAsOf": "2026-12-09T09:00:00.000Z",
+      "dataAsOf": "2026-12-09T10:00:00.000Z",
       "verifiedSkip": false
     }
   }
