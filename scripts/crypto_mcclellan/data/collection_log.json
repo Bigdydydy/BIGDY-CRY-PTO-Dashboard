@@ -312,5 +312,10 @@
   "collected_at": "2026-12-08T11:16:44Z",
   "failed": [],
   "sampling_basis": "utc_snapshot"
+ },
+ "2026-12-09": {
+  "collected_at": "2026-12-09T11:58:50Z",
+  "failed": [],
+  "sampling_basis": "utc_snapshot"
  }
 }
