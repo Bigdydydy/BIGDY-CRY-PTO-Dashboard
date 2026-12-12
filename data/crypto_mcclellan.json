@@ -3,9 +3,9 @@
   "title": "加密麦克莱伦市场宽度振荡器",
   "subtitle": "Core Top 100 (按前次采样市值) vs 链上 Meme (Solana · BSC · Robinhood) · 比率调整 McClellan",
   "version": "3.0.0",
-  "generated_at": "2026-12-11T02:57:50Z",
-  "benchmark_date": "2026-12-11",
-  "total_days": 433,
+  "generated_at": "2026-12-12T02:51:38Z",
+  "benchmark_date": "2026-12-12",
+  "total_days": 434,
   "sampling_basis": "daily_snapshots_not_fixed_utc_close",
   "quality": {
    "historical_candidate_survivorship_bias": true,
@@ -38,7 +38,7 @@
    "candidate_n": 300,
    "source": "CoinGecko",
    "history_start": "2025-10-05",
-   "excluded_count": 103
+   "excluded_count": 102
   },
   "frontier": {
    "chains": [
@@ -80,98 +80,98 @@
   "frontier": null
  },
  "current": {
-  "date": "2026-12-11",
-  "btc_close": 46855.0,
+  "date": "2026-12-12",
+  "btc_close": 47465.0,
   "core": {
    "ready": false,
-   "breadth_days": 433,
+   "breadth_days": 434,
    "warmup_days": 40,
-   "valid_streak_days": 28,
+   "valid_streak_days": 0,
    "last_valid": {
     "date": "2026-11-12",
     "oscillator": -38.71,
     "summation": -487.2
    },
    "last_reset": {
-    "date": "2026-11-13",
+    "date": "2026-12-12",
     "reason": "incomplete_quotes",
     "constituents": 99,
     "expected_constituents": 100,
     "missing_members": [
-     "quantixai"
+     "super-cat"
     ]
    },
-   "date": "2026-12-11",
-   "advances": 12,
-   "declines": 88,
-   "unchanged": 0,
-   "constituents": 100,
-   "ramo": -760.0,
+   "date": "2026-12-12",
+   "advances": 55,
+   "declines": 43,
+   "unchanged": 1,
+   "constituents": 99,
+   "ramo": 122.4,
    "oscillator": null,
    "summation": null,
    "summation_change_10d": null,
    "percentile": null,
    "expected_constituents": 100,
-   "coverage_pct": 100.0,
-   "observed_at": "2026-12-11T02:51:30Z",
+   "coverage_pct": 99.0,
+   "observed_at": "2026-12-12T02:49:22Z",
    "sampling_time_verified": true
   },
   "frontier": {
    "ready": true,
-   "breadth_days": 68,
+   "breadth_days": 69,
    "warmup_days": 40,
-   "valid_streak_days": 68,
+   "valid_streak_days": 69,
    "last_valid": {
-    "date": "2026-12-11",
-    "oscillator": 25.65,
-    "summation": 466.5
+    "date": "2026-12-12",
+    "oscillator": 33.92,
+    "summation": 500.4
    },
    "last_reset": null,
-   "date": "2026-12-11",
-   "advances": 20,
-   "declines": 63,
-   "unchanged": 3,
-   "constituents": 86,
-   "ramo": -535.2,
-   "oscillator": 25.65,
-   "summation": 466.5,
-   "summation_change_10d": 295.8,
-   "percentile": 64.0,
-   "expected_constituents": 86,
+   "date": "2026-12-12",
+   "advances": 40,
+   "declines": 37,
+   "unchanged": 1,
+   "constituents": 78,
+   "ramo": 28.6,
+   "oscillator": 33.92,
+   "summation": 500.4,
+   "summation_change_10d": 291.6,
+   "percentile": 69.0,
+   "expected_constituents": 78,
    "coverage_pct": 100.0,
-   "observed_at": "2026-12-11T02:57:21Z",
+   "observed_at": "2026-12-12T02:50:54Z",
    "sampling_time_verified": true,
    "started": "2026-10-04",
-   "tracked_today": 78,
+   "tracked_today": 80,
    "tracked_by_chain": {
-    "solana": 21,
-    "bsc": 35,
-    "robinhood": 22
+    "solana": 22,
+    "bsc": 38,
+    "robinhood": 20
    },
    "chains": {
     "bsc": {
-     "adv": 11,
-     "dec": 24,
-     "n": 36
+     "adv": 19,
+     "dec": 16,
+     "n": 35
     },
     "robinhood": {
-     "adv": 5,
-     "dec": 24,
-     "n": 30
+     "adv": 13,
+     "dec": 8,
+     "n": 22
     },
     "solana": {
-     "adv": 4,
-     "dec": 15,
-     "n": 20
+     "adv": 8,
+     "dec": 13,
+     "n": 21
     }
    },
-   "dead": 10,
-   "entries": 4,
-   "exits": 12,
-   "age_median": 12.0,
+   "dead": 2,
+   "entries": 13,
+   "exits": 11,
+   "age_median": 32.5,
    "low_sample": false,
-   "ramo_pooled": -518.1,
-   "anchor_corr_days": 27,
+   "ramo_pooled": 39.0,
+   "anchor_corr_days": 28,
    "anchor_corr": null
   }
  },
@@ -4067,7 +4067,7 @@
   {
    "date": "2026-03-16",
    "btc_close": 74679.37,
-   "dex_volume": 4.761,
+   "dex_volume": 4.763,
    "dex_momentum": -0.9,
    "core_adv": 66,
    "core_dec": 34,
@@ -4116,7 +4116,7 @@
    "date": "2026-03-18",
    "btc_close": 71220.05,
    "dex_volume": 5.616,
-   "dex_momentum": -0.1,
+   "dex_momentum": -0.0,
    "core_adv": 10,
    "core_dec": 90,
    "core_n": 100,
@@ -4620,7 +4620,7 @@
    "date": "2026-04-08",
    "btc_close": 70644.79,
    "dex_volume": 3.639,
-   "dex_momentum": -23.5,
+   "dex_momentum": -23.6,
    "core_adv": 16,
    "core_dec": 84,
    "core_n": 100,
@@ -8267,7 +8267,7 @@
   {
    "date": "2026-09-07",
    "btc_close": 79093.46,
-   "dex_volume": 6.364,
+   "dex_volume": 6.363,
    "dex_momentum": 31.1,
    "core_adv": 39,
    "core_dec": 61,
@@ -8339,7 +8339,7 @@
   {
    "date": "2026-09-10",
    "btc_close": 76554.99,
-   "dex_volume": 6.36,
+   "dex_volume": 6.359,
    "dex_momentum": 27.2,
    "core_adv": 13,
    "core_dec": 87,
@@ -8363,7 +8363,7 @@
   {
    "date": "2026-09-11",
    "btc_close": 77203.53,
-   "dex_volume": 7.622,
+   "dex_volume": 7.621,
    "dex_momentum": 24.1,
    "core_adv": 64,
    "core_dec": 36,
@@ -8459,8 +8459,8 @@
   {
    "date": "2026-09-15",
    "btc_close": 75590.24,
-   "dex_volume": 5.784,
-   "dex_momentum": -0.2,
+   "dex_volume": 5.783,
+   "dex_momentum": -0.3,
    "core_adv": 10,
    "core_dec": 90,
    "core_n": 100,
@@ -8483,7 +8483,7 @@
   {
    "date": "2026-09-16",
    "btc_close": 76146.81,
-   "dex_volume": 5.549,
+   "dex_volume": 5.548,
    "dex_momentum": -4.1,
    "core_adv": 78,
    "core_dec": 22,
@@ -8531,7 +8531,7 @@
   {
    "date": "2026-09-18",
    "btc_close": 80873.58,
-   "dex_volume": 6.632,
+   "dex_volume": 6.631,
    "dex_momentum": -10.0,
    "core_adv": 92,
    "core_dec": 8,
@@ -8580,7 +8580,7 @@
    "date": "2026-09-20",
    "btc_close": 81169.04,
    "dex_volume": 5.042,
-   "dex_momentum": -6.1,
+   "dex_momentum": -6.2,
    "core_adv": 56,
    "core_dec": 44,
    "core_n": 100,
@@ -8651,7 +8651,7 @@
   {
    "date": "2026-09-23",
    "btc_close": 84382.4,
-   "dex_volume": 5.161,
+   "dex_volume": 5.16,
    "dex_momentum": -7.9,
    "core_adv": 13,
    "core_dec": 87,
@@ -8675,7 +8675,7 @@
   {
    "date": "2026-09-24",
    "btc_close": 84377.96,
-   "dex_volume": 4.927,
+   "dex_volume": 4.926,
    "dex_momentum": -8.4,
    "core_adv": 74,
    "core_dec": 26,
@@ -8747,7 +8747,7 @@
   {
    "date": "2026-09-27",
    "btc_close": 84448.75,
-   "dex_volume": 3.629,
+   "dex_volume": 3.628,
    "dex_momentum": -19.6,
    "core_adv": 55,
    "core_dec": 45,
@@ -8772,7 +8772,7 @@
    "date": "2026-09-28",
    "btc_close": 83479.25,
    "dex_volume": 5.324,
-   "dex_momentum": -23.3,
+   "dex_momentum": -23.4,
    "core_adv": 18,
    "core_dec": 82,
    "core_n": 100,
@@ -8819,7 +8819,7 @@
   {
    "date": "2026-09-30",
    "btc_close": 83576.13,
-   "dex_volume": 5.602,
+   "dex_volume": 5.601,
    "dex_momentum": -20.9,
    "core_adv": 60,
    "core_dec": 40,
@@ -8939,7 +8939,7 @@
   {
    "date": "2026-10-05",
    "btc_close": 85539.0,
-   "dex_volume": 4.062,
+   "dex_volume": 4.061,
    "dex_momentum": -14.3,
    "core_adv": 49,
    "core_dec": 48,
@@ -8969,7 +8969,7 @@
   {
    "date": "2026-10-06",
    "btc_close": 84067.0,
-   "dex_volume": 3.763,
+   "dex_volume": 3.762,
    "dex_momentum": -16.5,
    "core_adv": 13,
    "core_dec": 87,
@@ -8999,7 +8999,7 @@
   {
    "date": "2026-10-07",
    "btc_close": 82494.0,
-   "dex_volume": 4.122,
+   "dex_volume": 4.121,
    "dex_momentum": -20.4,
    "core_adv": 15,
    "core_dec": 85,
@@ -9029,7 +9029,7 @@
   {
    "date": "2026-10-08",
    "btc_close": 82464.0,
-   "dex_volume": 4.802,
+   "dex_volume": 4.8,
    "dex_momentum": -20.8,
    "core_adv": 34,
    "core_dec": 63,
@@ -9120,7 +9120,7 @@
    "date": "2026-10-11",
    "btc_close": 83694.0,
    "dex_volume": 2.419,
-   "dex_momentum": -30.0,
+   "dex_momentum": -30.1,
    "core_adv": 81,
    "core_dec": 18,
    "core_n": 100,
@@ -9179,7 +9179,7 @@
   {
    "date": "2026-10-13",
    "btc_close": 83504.0,
-   "dex_volume": 4.504,
+   "dex_volume": 4.503,
    "dex_momentum": -24.8,
    "core_adv": 29,
    "core_dec": 70,
@@ -9209,7 +9209,7 @@
   {
    "date": "2026-10-14",
    "btc_close": 81511.0,
-   "dex_volume": 4.226,
+   "dex_volume": 4.225,
    "dex_momentum": -22.8,
    "core_adv": 4,
    "core_dec": 96,
@@ -9239,7 +9239,7 @@
   {
    "date": "2026-10-15",
    "btc_close": 82021.0,
-   "dex_volume": 4.983,
+   "dex_volume": 4.982,
    "dex_momentum": -21.7,
    "core_adv": 88,
    "core_dec": 12,
@@ -9389,7 +9389,7 @@
   {
    "date": "2026-10-20",
    "btc_close": 82846.0,
-   "dex_volume": 4.563,
+   "dex_volume": 4.562,
    "dex_momentum": -4.2,
    "core_adv": 86,
    "core_dec": 11,
@@ -9509,7 +9509,7 @@
   {
    "date": "2026-10-24",
    "btc_close": 80840.0,
-   "dex_volume": 2.864,
+   "dex_volume": 2.863,
    "dex_momentum": -6.6,
    "core_adv": 12,
    "core_dec": 86,
@@ -9569,7 +9569,7 @@
   {
    "date": "2026-10-26",
    "btc_close": 80038.0,
-   "dex_volume": 3.789,
+   "dex_volume": 3.788,
    "dex_momentum": -8.2,
    "core_adv": 29,
    "core_dec": 67,
@@ -9599,7 +9599,7 @@
   {
    "date": "2026-10-27",
    "btc_close": 79653.0,
-   "dex_volume": 3.129,
+   "dex_volume": 3.128,
    "dex_momentum": -11.7,
    "core_adv": 24,
    "core_dec": 74,
@@ -9629,7 +9629,7 @@
   {
    "date": "2026-10-28",
    "btc_close": 80815.0,
-   "dex_volume": 3.462,
+   "dex_volume": 3.461,
    "dex_momentum": -12.4,
    "core_adv": 84,
    "core_dec": 15,
@@ -9659,7 +9659,7 @@
   {
    "date": "2026-10-29",
    "btc_close": 79937.0,
-   "dex_volume": 4.857,
+   "dex_volume": 4.856,
    "dex_momentum": -7.2,
    "core_adv": 13,
    "core_dec": 86,
@@ -9689,7 +9689,7 @@
   {
    "date": "2026-10-30",
    "btc_close": 78518.0,
-   "dex_volume": 4.044,
+   "dex_volume": 4.043,
    "dex_momentum": -5.3,
    "core_adv": 18,
    "core_dec": 81,
@@ -9839,7 +9839,7 @@
   {
    "date": "2026-11-04",
    "btc_close": 77933.0,
-   "dex_volume": 4.364,
+   "dex_volume": 4.363,
    "dex_momentum": -6.6,
    "core_adv": 87,
    "core_dec": 7,
@@ -9869,7 +9869,7 @@
   {
    "date": "2026-11-05",
    "btc_close": 80586.0,
-   "dex_volume": 4.272,
+   "dex_volume": 4.271,
    "dex_momentum": -8.6,
    "core_adv": 75,
    "core_dec": 24,
@@ -9989,7 +9989,7 @@
   {
    "date": "2026-11-09",
    "btc_close": 74131.0,
-   "dex_volume": 3.214,
+   "dex_volume": 3.213,
    "dex_momentum": -8.6,
    "core_adv": 7,
    "core_dec": 93,
@@ -10019,7 +10019,7 @@
   {
    "date": "2026-11-10",
    "btc_close": 74773.0,
-   "dex_volume": 2.766,
+   "dex_volume": 2.765,
    "dex_momentum": -9.0,
    "core_adv": 85,
    "core_dec": 14,
@@ -10049,7 +10049,7 @@
   {
    "date": "2026-11-11",
    "btc_close": 73552.0,
-   "dex_volume": 3.156,
+   "dex_volume": 3.155,
    "dex_momentum": -13.0,
    "core_adv": 17,
    "core_dec": 83,
@@ -10080,7 +10080,7 @@
    "date": "2026-11-12",
    "btc_close": 73542.0,
    "dex_volume": 3.077,
-   "dex_momentum": -17.2,
+   "dex_momentum": -17.3,
    "core_adv": 30,
    "core_dec": 65,
    "core_n": 100,
@@ -10109,7 +10109,7 @@
   {
    "date": "2026-11-13",
    "btc_close": 69195.0,
-   "dex_volume": 3.48,
+   "dex_volume": 3.478,
    "dex_momentum": -15.6,
    "core_adv": 20,
    "core_dec": 77,
@@ -10139,7 +10139,7 @@
   {
    "date": "2026-11-14",
    "btc_close": 67349.0,
-   "dex_volume": 3.633,
+   "dex_volume": 3.631,
    "dex_momentum": -7.8,
    "core_adv": 13,
    "core_dec": 86,
@@ -10169,7 +10169,7 @@
   {
    "date": "2026-11-15",
    "btc_close": 64335.0,
-   "dex_volume": 2.996,
+   "dex_volume": 2.995,
    "dex_momentum": -3.7,
    "core_adv": 8,
    "core_dec": 92,
@@ -10199,7 +10199,7 @@
   {
    "date": "2026-11-16",
    "btc_close": 64618.0,
-   "dex_volume": 3.062,
+   "dex_volume": 3.061,
    "dex_momentum": -3.9,
    "core_adv": 59,
    "core_dec": 39,
@@ -10229,8 +10229,8 @@
   {
    "date": "2026-11-17",
    "btc_close": 64523.0,
-   "dex_volume": 2.923,
-   "dex_momentum": -1.7,
+   "dex_volume": 2.922,
+   "dex_momentum": -1.8,
    "core_adv": 71,
    "core_dec": 28,
    "core_n": 100,
@@ -10289,7 +10289,7 @@
   {
    "date": "2026-11-19",
    "btc_close": 63623.0,
-   "dex_volume": 3.374,
+   "dex_volume": 3.373,
    "dex_momentum": 0.0,
    "core_adv": 34,
    "core_dec": 65,
@@ -10319,7 +10319,7 @@
   {
    "date": "2026-11-20",
    "btc_close": 61649.0,
-   "dex_volume": 3.717,
+   "dex_volume": 3.714,
    "dex_momentum": 1.1,
    "core_adv": 6,
    "core_dec": 93,
@@ -10349,7 +10349,7 @@
   {
    "date": "2026-11-21",
    "btc_close": 58202.0,
-   "dex_volume": 2.804,
+   "dex_volume": 2.803,
    "dex_momentum": -2.6,
    "core_adv": 9,
    "core_dec": 91,
@@ -10409,7 +10409,7 @@
   {
    "date": "2026-11-23",
    "btc_close": 61361.0,
-   "dex_volume": 3.89,
+   "dex_volume": 3.889,
    "dex_momentum": -1.9,
    "core_adv": 93,
    "core_dec": 7,
@@ -10439,7 +10439,7 @@
   {
    "date": "2026-11-24",
    "btc_close": 59909.0,
-   "dex_volume": 2.948,
+   "dex_volume": 2.947,
    "dex_momentum": -1.4,
    "core_adv": 30,
    "core_dec": 69,
@@ -10619,7 +10619,7 @@
   {
    "date": "2026-11-30",
    "btc_close": 59490.0,
-   "dex_volume": 2.698,
+   "dex_volume": 2.697,
    "dex_momentum": -22.0,
    "core_adv": 64,
    "core_dec": 34,
@@ -10649,7 +10649,7 @@
   {
    "date": "2026-12-01",
    "btc_close": 60599.0,
-   "dex_volume": 2.746,
+   "dex_volume": 2.745,
    "dex_momentum": -22.6,
    "core_adv": 76,
    "core_dec": 22,
@@ -10709,7 +10709,7 @@
   {
    "date": "2026-12-03",
    "btc_close": 59245.0,
-   "dex_volume": 4.761,
+   "dex_volume": 4.758,
    "dex_momentum": -8.4,
    "core_adv": 34,
    "core_dec": 64,
@@ -10739,7 +10739,7 @@
   {
    "date": "2026-12-04",
    "btc_close": 52913.0,
-   "dex_volume": 4.323,
+   "dex_volume": 4.322,
    "dex_momentum": -0.4,
    "core_adv": 16,
    "core_dec": 84,
@@ -10769,7 +10769,7 @@
   {
    "date": "2026-12-05",
    "btc_close": 44934.0,
-   "dex_volume": 3.768,
+   "dex_volume": 3.766,
    "dex_momentum": 4.6,
    "core_adv": 9,
    "core_dec": 91,
@@ -10799,7 +10799,7 @@
   {
    "date": "2026-12-06",
    "btc_close": 43983.0,
-   "dex_volume": 2.15,
+   "dex_volume": 2.149,
    "dex_momentum": 4.3,
    "core_adv": 53,
    "core_dec": 43,
@@ -10829,7 +10829,7 @@
   {
    "date": "2026-12-07",
    "btc_close": 48416.0,
-   "dex_volume": 2.688,
+   "dex_volume": 2.687,
    "dex_momentum": 4.0,
    "core_adv": 86,
    "core_dec": 14,
@@ -10919,8 +10919,8 @@
   {
    "date": "2026-12-10",
    "btc_close": 50192.0,
-   "dex_volume": null,
-   "dex_momentum": null,
+   "dex_volume": 2.031,
+   "dex_momentum": -12.0,
    "core_adv": 81,
    "core_dec": 18,
    "core_n": 100,
@@ -10975,6 +10975,36 @@
    "frontier_age_median": 12.0,
    "frontier_low_sample": false,
    "frontier_ramo_pooled": -518.1
+  },
+  {
+   "date": "2026-12-12",
+   "btc_close": 47465.0,
+   "dex_volume": null,
+   "dex_momentum": null,
+   "core_adv": 55,
+   "core_dec": 43,
+   "core_n": 99,
+   "core_ramo": 122.4,
+   "core_oscillator": null,
+   "core_summation": null,
+   "core_band_low": -61.11,
+   "core_band_high": 57.32,
+   "core_coverage_pct": 99.0,
+   "frontier_adv": 40,
+   "frontier_dec": 37,
+   "frontier_n": 78,
+   "frontier_ramo": 28.6,
+   "frontier_oscillator": 33.92,
+   "frontier_summation": 500.4,
+   "frontier_band_low": null,
+   "frontier_band_high": null,
+   "frontier_coverage_pct": 100.0,
+   "frontier_dead": 2,
+   "frontier_entries": 13,
+   "frontier_exits": 11,
+   "frontier_age_median": 32.5,
+   "frontier_low_sample": false,
+   "frontier_ramo_pooled": 39.0
   }
  ],
  "structure": {
@@ -10997,27 +11027,27 @@
    "fixed_danger_threshold": null
   },
   "current": {
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "ready": false,
-   "index_ready": true,
-   "status": "warming_up",
-   "consecutive_days": 28,
-   "ew_index": 75.1251,
-   "cw_index": 69.9854,
+   "index_ready": false,
+   "status": "incomplete_quotes",
+   "consecutive_days": 0,
+   "ew_index": null,
+   "cw_index": null,
    "ew_drawdown_52w": null,
    "cw_drawdown_52w": null,
    "drawdown_gap_pp": null,
    "gap_percentile": null,
-   "median_constituent_drawdown_52w": 60.759,
-   "drawdown_eligible": 96,
-   "pct_above_sma200": 13.2653,
-   "sma200_eligible": 98,
-   "constituents": 100,
+   "median_constituent_drawdown_52w": null,
+   "drawdown_eligible": 0,
+   "pct_above_sma200": null,
+   "sma200_eligible": 0,
+   "constituents": 99,
    "expected_constituents": 100,
-   "coverage_pct": 100.0,
+   "coverage_pct": 99.0,
    "realized_vol_30d": null,
    "alt_btc_corr_30d": null,
-   "volatility_observations": 28
+   "volatility_observations": 0
   },
   "series": [
    {
@@ -20978,6 +21008,29 @@
     "realized_vol_30d": null,
     "alt_btc_corr_30d": null,
     "volatility_observations": 28
+   },
+   {
+    "date": "2026-12-12",
+    "ready": false,
+    "index_ready": false,
+    "status": "incomplete_quotes",
+    "consecutive_days": 0,
+    "ew_index": null,
+    "cw_index": null,
+    "ew_drawdown_52w": null,
+    "cw_drawdown_52w": null,
+    "drawdown_gap_pp": null,
+    "gap_percentile": null,
+    "median_constituent_drawdown_52w": null,
+    "drawdown_eligible": 0,
+    "pct_above_sma200": null,
+    "sma200_eligible": 0,
+    "constituents": 99,
+    "expected_constituents": 100,
+    "coverage_pct": 99.0,
+    "realized_vol_30d": null,
+    "alt_btc_corr_30d": null,
+    "volatility_observations": 0
    }
   ]
  }
