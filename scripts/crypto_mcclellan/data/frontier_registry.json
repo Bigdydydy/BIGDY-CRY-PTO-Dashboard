@@ -178,7 +178,7 @@
   "address": "0x444045b0ee1ee319a660a5e3d604ca0ffa35acaa",
   "chain": "bsc",
   "first_qualified": "2026-10-12",
-  "last_qualified": "2026-11-29",
+  "last_qualified": "2026-12-12",
   "symbol": "BTW"
  },
  "bsc:0x477c2c0459004e3354ba427fa285d7c053203c0e": {
@@ -551,6 +551,13 @@
   "first_qualified": "2026-10-16",
   "last_qualified": "2026-12-09",
   "symbol": "DNA"
+ },
+ "bsc:0xa993779197474f0cbb1003f17273bd22b8e57777": {
+  "address": "0xa993779197474f0cbb1003f17273bd22b8e57777",
+  "chain": "bsc",
+  "first_qualified": "2026-12-12",
+  "last_qualified": "2026-12-12",
+  "symbol": "BEAT"
  },
  "bsc:0xaa036928c9c0df07d525b55ea8ee690bb5a628c1": {
   "address": "0xaa036928c9c0df07d525b55ea8ee690bb5a628c1",
@@ -1035,6 +1042,13 @@
   "last_qualified": "2026-11-24",
   "symbol": "HOOKR"
  },
+ "robinhood:0x6640c1731d1afde2f9ec6883d7274c983b3e0941": {
+  "address": "0x6640c1731d1afde2f9ec6883d7274c983b3e0941",
+  "chain": "robinhood",
+  "first_qualified": "2026-12-12",
+  "last_qualified": "2026-12-12",
+  "symbol": "CASHCAT"
+ },
  "robinhood:0x664be172f09592fe0800989abda828dedcf1179d": {
   "address": "0x664be172f09592fe0800989abda828dedcf1179d",
   "chain": "robinhood",
@@ -1497,6 +1511,13 @@
   "last_qualified": "2026-11-23",
   "symbol": "PONS"
  },
+ "robinhood:0xbe711113ef65cc50909320222eb07a6c7948f7b8": {
+  "address": "0xbe711113ef65cc50909320222eb07a6c7948f7b8",
+  "chain": "robinhood",
+  "first_qualified": "2026-12-12",
+  "last_qualified": "2026-12-12",
+  "symbol": "PONS"
+ },
  "robinhood:0xbf359771d9eff686962fa80edda9ce396f6a3bd4": {
   "address": "0xbf359771d9eff686962fa80edda9ce396f6a3bd4",
   "chain": "robinhood",
@@ -1683,7 +1704,7 @@
   "address": "0xe8ffd7e24187f72afb08d75b1bb13088a989a791",
   "chain": "robinhood",
   "first_qualified": "2026-10-07",
-  "last_qualified": "2026-12-04",
+  "last_qualified": "2026-12-12",
   "symbol": "DELTA"
  },
  "robinhood:0xe92906149fef3599175f6b3fca3e96954388fb46": {
