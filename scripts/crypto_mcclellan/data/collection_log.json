@@ -329,7 +329,7 @@
   "sampling_basis": "utc_snapshot"
  },
  "2026-12-12": {
-  "collected_at": "2026-12-12T15:06:33Z",
+  "collected_at": "2026-12-12T18:53:00Z",
   "failed": [
    "core"
   ],

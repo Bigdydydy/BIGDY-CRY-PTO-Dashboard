@@ -1,13 +1,13 @@
 {
   "id": "mcclellan_daily",
   "status": "failed",
-  "lastAttemptAt": "2026-12-12T15:07:05.104Z",
+  "lastAttemptAt": "2026-12-12T18:53:27.292Z",
   "lastSuccessAt": "2026-12-11T23:52:22.447Z",
   "lastError": "pipeline: pipeline outcome failure",
   "steps": {
     "pipeline": {
       "status": "failed",
-      "lastAttemptAt": "2026-12-12T15:07:05.104Z",
+      "lastAttemptAt": "2026-12-12T18:53:27.293Z",
       "lastSuccessAt": "2026-12-11T23:52:22.447Z",
       "lastError": "pipeline outcome failure",
       "dataAsOf": null,

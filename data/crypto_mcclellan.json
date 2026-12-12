@@ -3,7 +3,7 @@
   "title": "加密麦克莱伦市场宽度振荡器",
   "subtitle": "Core Top 100 (按前次采样市值) vs 链上 Meme (Solana · BSC · Robinhood) · 比率调整 McClellan",
   "version": "3.0.0",
-  "generated_at": "2026-12-12T15:07:04Z",
+  "generated_at": "2026-12-12T18:53:27Z",
   "benchmark_date": "2026-12-12",
   "total_days": 434,
   "sampling_basis": "daily_snapshots_not_fixed_utc_close",
@@ -81,7 +81,7 @@
  },
  "current": {
   "date": "2026-12-12",
-  "btc_close": 48025.0,
+  "btc_close": 47691.0,
   "core": {
    "ready": false,
    "breadth_days": 434,
@@ -102,18 +102,18 @@
     ]
    },
    "date": "2026-12-12",
-   "advances": 59,
-   "declines": 37,
-   "unchanged": 3,
+   "advances": 53,
+   "declines": 46,
+   "unchanged": 0,
    "constituents": 99,
-   "ramo": 229.2,
+   "ramo": 70.7,
    "oscillator": null,
    "summation": null,
    "summation_change_10d": null,
    "percentile": null,
    "expected_constituents": 100,
    "coverage_pct": 99.0,
-   "observed_at": "2026-12-12T15:04:57Z",
+   "observed_at": "2026-12-12T18:51:26Z",
    "sampling_time_verified": true
   },
   "frontier": {
@@ -123,45 +123,45 @@
    "valid_streak_days": 69,
    "last_valid": {
     "date": "2026-12-12",
-    "oscillator": 42.49,
-    "summation": 509.0
+    "oscillator": 38.84,
+    "summation": 505.3
    },
    "last_reset": null,
    "date": "2026-12-12",
-   "advances": 45,
-   "declines": 32,
-   "unchanged": 1,
+   "advances": 42,
+   "declines": 34,
+   "unchanged": 2,
    "constituents": 78,
-   "ramo": 200.0,
-   "oscillator": 42.49,
-   "summation": 509.0,
-   "summation_change_10d": 300.2,
-   "percentile": 86.0,
+   "ramo": 127.0,
+   "oscillator": 38.84,
+   "summation": 505.3,
+   "summation_change_10d": 296.5,
+   "percentile": 76.0,
    "expected_constituents": 78,
    "coverage_pct": 100.0,
-   "observed_at": "2026-12-12T15:06:30Z",
+   "observed_at": "2026-12-12T18:52:57Z",
    "sampling_time_verified": true,
    "started": "2026-10-04",
    "tracked_today": 81,
    "tracked_by_chain": {
-    "solana": 21,
+    "solana": 22,
     "bsc": 39,
-    "robinhood": 21
+    "robinhood": 20
    },
    "chains": {
     "bsc": {
-     "adv": 18,
+     "adv": 17,
      "dec": 17,
      "n": 35
     },
     "robinhood": {
-     "adv": 18,
-     "dec": 3,
+     "adv": 14,
+     "dec": 7,
      "n": 22
     },
     "solana": {
-     "adv": 9,
-     "dec": 12,
+     "adv": 11,
+     "dec": 10,
      "n": 21
     }
    },
@@ -170,7 +170,7 @@
    "exits": 11,
    "age_median": 32.5,
    "low_sample": false,
-   "ramo_pooled": 168.8,
+   "ramo_pooled": 105.3,
    "anchor_corr_days": 28,
    "anchor_corr": null
   }
@@ -10978,24 +10978,24 @@
   },
   {
    "date": "2026-12-12",
-   "btc_close": 48025.0,
+   "btc_close": 47691.0,
    "dex_volume": null,
    "dex_momentum": null,
-   "core_adv": 59,
-   "core_dec": 37,
+   "core_adv": 53,
+   "core_dec": 46,
    "core_n": 99,
-   "core_ramo": 229.2,
+   "core_ramo": 70.7,
    "core_oscillator": null,
    "core_summation": null,
    "core_band_low": -61.11,
    "core_band_high": 57.32,
    "core_coverage_pct": 99.0,
-   "frontier_adv": 45,
-   "frontier_dec": 32,
+   "frontier_adv": 42,
+   "frontier_dec": 34,
    "frontier_n": 78,
-   "frontier_ramo": 200.0,
-   "frontier_oscillator": 42.49,
-   "frontier_summation": 509.0,
+   "frontier_ramo": 127.0,
+   "frontier_oscillator": 38.84,
+   "frontier_summation": 505.3,
    "frontier_band_low": null,
    "frontier_band_high": null,
    "frontier_coverage_pct": 100.0,
@@ -11004,7 +11004,7 @@
    "frontier_exits": 11,
    "frontier_age_median": 32.5,
    "frontier_low_sample": false,
-   "frontier_ramo_pooled": 168.8
+   "frontier_ramo_pooled": 105.3
   }
  ],
  "structure": {
