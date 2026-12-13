@@ -334,5 +334,10 @@
    "core"
   ],
   "sampling_basis": "utc_snapshot"
+ },
+ "2026-12-13": {
+  "collected_at": "2026-12-13T01:31:53Z",
+  "failed": [],
+  "sampling_basis": "utc_snapshot"
  }
 }
