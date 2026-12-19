@@ -3145,19 +3145,19 @@
   ],
   "evidence": {},
   "mnav": {
-    "computedAt": "2026-12-19T05:29:46.550Z",
-    "priceAsOf": "2026-12-19T05:29:46.598Z",
+    "computedAt": "2026-12-19T12:35:28.237Z",
+    "priceAsOf": "2026-12-19T12:35:27.777Z",
     "mstrPriceUsd": 59.150001525878906,
-    "btcPriceUsd": 46932.42,
+    "btcPriceUsd": 47125.75,
     "btcSource": "coinbase",
     "mstrSource": "yahoo",
     "capitalSource": "sec",
     "capitalAsOf": "2026-12-13",
     "result": {
-      "mnav": 1.0046,
-      "netBtcUsd": 26127777126,
-      "netBtcBtc": 556710.6304,
-      "netBpsUsd": 58.88,
+      "mnav": 0.9983,
+      "netBtcUsd": 26292784281,
+      "netBtcBtc": 557928.1875,
+      "netBpsUsd": 59.25,
       "fdso": 443738579,
       "usdAssetsUsd": 4527400000,
       "claimsUsd": 18456443344,
@@ -3182,7 +3182,7 @@
       },
       "inputs": {
         "mstrPriceUsd": 59.150001525878906,
-        "btcPriceUsd": 46932.42,
+        "btcPriceUsd": 47125.75,
         "capitalAsOf": "2026-12-13"
       },
       "issues": []
@@ -3192,53 +3192,53 @@
   "dataHealth": {
     "sources": {
       "mstr_official_ledger": {
-        "lastAttemptAt": "2026-12-19T05:29:46.550Z",
+        "lastAttemptAt": "2026-12-19T12:35:28.237Z",
         "lastSuccessAt": null,
         "dataAsOf": null,
         "asOfKind": null,
         "source": "disk",
         "lastError": "HTTP 403",
-        "consecutiveFailures": 132,
+        "consecutiveFailures": 133,
         "issues": [],
         "available": false
       },
       "mstr_official_shares": {
-        "lastAttemptAt": "2026-12-19T05:29:46.550Z",
+        "lastAttemptAt": "2026-12-19T12:35:28.237Z",
         "lastSuccessAt": null,
         "dataAsOf": null,
         "asOfKind": null,
         "source": "disk",
         "lastError": "HTTP 403",
-        "consecutiveFailures": 132,
+        "consecutiveFailures": 133,
         "issues": [],
         "available": false
       },
       "mstr_official_capital": {
-        "lastAttemptAt": "2026-12-19T05:29:46.550Z",
+        "lastAttemptAt": "2026-12-19T12:35:28.237Z",
         "lastSuccessAt": null,
         "dataAsOf": null,
         "asOfKind": null,
         "source": "disk",
         "lastError": "HTTP 403",
-        "consecutiveFailures": 132,
+        "consecutiveFailures": 133,
         "issues": [],
         "available": false
       },
       "mstr_official_press": {
-        "lastAttemptAt": "2026-12-19T05:29:46.550Z",
+        "lastAttemptAt": "2026-12-19T12:35:28.237Z",
         "lastSuccessAt": null,
         "dataAsOf": null,
         "asOfKind": null,
         "source": "disk",
         "lastError": "HTTP 403",
-        "consecutiveFailures": 132,
+        "consecutiveFailures": 133,
         "issues": [],
         "available": false
       },
       "mstr_sec_index": {
-        "lastAttemptAt": "2026-12-19T05:29:46.550Z",
-        "lastSuccessAt": "2026-12-19T05:29:46.550Z",
-        "dataAsOf": "2026-12-19T05:29:46.550Z",
+        "lastAttemptAt": "2026-12-19T12:35:28.237Z",
+        "lastSuccessAt": "2026-12-19T12:35:28.237Z",
+        "dataAsOf": "2026-12-19T12:35:28.237Z",
         "asOfKind": "received",
         "source": "https://data.sec.gov/submissions/CIK0001050446.json",
         "lastError": null,
@@ -3247,9 +3247,9 @@
         "available": true
       },
       "mstr_mnav_inputs": {
-        "lastAttemptAt": "2026-12-19T05:29:46.550Z",
-        "lastSuccessAt": "2026-12-19T05:29:46.550Z",
-        "dataAsOf": "2026-12-19T05:29:46.550Z",
+        "lastAttemptAt": "2026-12-19T12:35:28.237Z",
+        "lastSuccessAt": "2026-12-19T12:35:28.237Z",
+        "dataAsOf": "2026-12-19T12:35:28.237Z",
         "asOfKind": "received",
         "source": "yahoo+coinbase",
         "lastError": null,
@@ -3258,9 +3258,9 @@
         "available": true
       },
       "mstr_sec_filings": {
-        "lastAttemptAt": "2026-12-19T05:29:46.550Z",
-        "lastSuccessAt": "2026-12-19T05:29:46.550Z",
-        "dataAsOf": "2026-12-19T05:29:46.550Z",
+        "lastAttemptAt": "2026-12-19T12:35:28.237Z",
+        "lastSuccessAt": "2026-12-19T12:35:28.237Z",
+        "dataAsOf": "2026-12-19T12:35:28.237Z",
         "asOfKind": "received",
         "source": "https://data.sec.gov/submissions/CIK0001050446.json",
         "lastError": null,
@@ -3272,8 +3272,8 @@
       }
     }
   },
-  "lastAttemptAt": "2026-12-19T05:29:46.550Z",
-  "lastCompletedAt": "2026-12-19T05:29:47.591Z",
+  "lastAttemptAt": "2026-12-19T12:35:28.237Z",
+  "lastCompletedAt": "2026-12-19T12:35:28.697Z",
   "secDocs": {
     "0001193125-26-424688": {
       "accession": "0001193125-26-424688",
