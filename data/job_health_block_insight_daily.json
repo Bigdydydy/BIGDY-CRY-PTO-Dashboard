@@ -1,31 +1,31 @@
 {
   "id": "block_insight_daily",
   "status": "partial",
-  "lastAttemptAt": "2026-12-20T15:12:47.361Z",
+  "lastAttemptAt": "2026-12-21T17:53:11.471Z",
   "lastSuccessAt": "2026-11-18T17:59:07.484Z",
-  "lastError": "marks: 68 open structure(s) missing mark/delivery for 2026-12-20 (e.g. ICE:BLOCK-254367)",
+  "lastError": "marks: 68 open structure(s) missing mark/delivery for 2026-12-21 (e.g. ICE:BLOCK-254367)",
   "steps": {
     "option_oi": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-20T15:12:47.503Z",
-      "lastSuccessAt": "2026-12-20T15:12:47.503Z",
+      "lastAttemptAt": "2026-12-21T17:53:11.601Z",
+      "lastSuccessAt": "2026-12-21T17:53:11.601Z",
       "lastError": null,
       "dataAsOf": null,
       "verifiedSkip": true
     },
     "block_trades": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-20T15:12:48.387Z",
-      "lastSuccessAt": "2026-12-20T15:12:48.387Z",
+      "lastAttemptAt": "2026-12-21T17:53:12.499Z",
+      "lastSuccessAt": "2026-12-21T17:53:12.499Z",
       "lastError": null,
-      "dataAsOf": "2026-12-19T00:00:00.000Z",
+      "dataAsOf": "2026-12-20T00:00:00.000Z",
       "verifiedSkip": false
     },
     "marks": {
       "status": "failed",
-      "lastAttemptAt": "2026-12-20T15:12:48.765Z",
+      "lastAttemptAt": "2026-12-21T17:53:12.838Z",
       "lastSuccessAt": "2026-11-18T17:59:07.474Z",
-      "lastError": "68 open structure(s) missing mark/delivery for 2026-12-20 (e.g. ICE:BLOCK-254367)",
+      "lastError": "68 open structure(s) missing mark/delivery for 2026-12-21 (e.g. ICE:BLOCK-254367)",
       "dataAsOf": null,
       "verifiedSkip": false
     }
