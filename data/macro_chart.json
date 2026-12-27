@@ -39765,7 +39765,7 @@
     },
     {
       "date": "2026-12-27",
-      "btcPrice": 49474.43,
+      "btcPrice": 49569.35,
       "mstrCost": 75340,
       "mstrHoldings": 855000,
       "mstrBuyVelocity30d": 123.2,
@@ -39782,7 +39782,7 @@
     }
   ],
   "summary": {
-    "currentBtc": 49474.43,
+    "currentBtc": 49569.35,
     "currentMstrCost": 75340,
     "currentMstrHoldings": 855000,
     "currentMstrVelocity30d": 123.2,
@@ -39996,7 +39996,7 @@
       "start": "2020-08-01",
       "end": "2026-12-27"
     },
-    "updatedAt": "2026-12-27T13:43:00.061Z"
+    "updatedAt": "2026-12-27T22:30:37.166Z"
   },
   "rawMstr": [
     {
@@ -40674,7 +40674,7 @@
         "stale": false,
         "expired": false,
         "ageMs": 0,
-        "dataAgeMs": 49380061,
+        "dataAgeMs": 81037166,
         "warnings": [],
         "policy": {
           "fetchWarnMs": 1800000,
@@ -40682,8 +40682,8 @@
           "dataWarnMs": 864000000,
           "dataBlockMs": 2592000000
         },
-        "lastAttemptAt": "2026-12-27T13:43:00.061Z",
-        "lastSuccessAt": "2026-12-27T13:43:00.061Z",
+        "lastAttemptAt": "2026-12-27T22:30:37.166Z",
+        "lastSuccessAt": "2026-12-27T22:30:37.166Z",
         "dataAsOf": "2026-12-27T00:00:00.000Z",
         "asOfKind": "source",
         "source": "macro/build",
@@ -40702,8 +40702,8 @@
         "usable": true,
         "stale": false,
         "expired": false,
-        "ageMs": 1602,
-        "dataAgeMs": 308580061,
+        "ageMs": 1475,
+        "dataAgeMs": 340237166,
         "warnings": [],
         "policy": {
           "fetchWarnMs": 1800000,
@@ -40711,8 +40711,8 @@
           "dataWarnMs": 432000000,
           "dataBlockMs": 1209600000
         },
-        "lastAttemptAt": "2026-12-27T13:42:58.459Z",
-        "lastSuccessAt": "2026-12-27T13:42:58.459Z",
+        "lastAttemptAt": "2026-12-27T22:30:35.691Z",
+        "lastSuccessAt": "2026-12-27T22:30:35.691Z",
         "dataAsOf": "2026-12-24T00:00:00.000Z",
         "asOfKind": "source",
         "source": "fred.stlouisfed.org+home.treasury.gov",
@@ -40729,8 +40729,8 @@
         "usable": true,
         "stale": false,
         "expired": false,
-        "ageMs": 1602,
-        "dataAgeMs": 308580061,
+        "ageMs": 1475,
+        "dataAgeMs": 340237166,
         "warnings": [],
         "policy": {
           "fetchWarnMs": 1800000,
@@ -40738,8 +40738,8 @@
           "dataWarnMs": 432000000,
           "dataBlockMs": 1209600000
         },
-        "lastAttemptAt": "2026-12-27T13:42:58.459Z",
-        "lastSuccessAt": "2026-12-27T13:42:58.459Z",
+        "lastAttemptAt": "2026-12-27T22:30:35.691Z",
+        "lastSuccessAt": "2026-12-27T22:30:35.691Z",
         "dataAsOf": "2026-12-24T00:00:00.000Z",
         "asOfKind": "source",
         "source": "fred.stlouisfed.org+home.treasury.gov",
@@ -40756,8 +40756,8 @@
         "usable": true,
         "stale": true,
         "expired": false,
-        "ageMs": 1588,
-        "dataAgeMs": 999780061,
+        "ageMs": 1425,
+        "dataAgeMs": 1031437166,
         "warnings": [
           "data at 2026-12-16T00:00:00.000Z exceeds dataWarnMs 864000000ms"
         ],
@@ -40767,8 +40767,8 @@
           "dataWarnMs": 864000000,
           "dataBlockMs": 2592000000
         },
-        "lastAttemptAt": "2026-12-27T13:42:58.473Z",
-        "lastSuccessAt": "2026-12-27T13:42:58.473Z",
+        "lastAttemptAt": "2026-12-27T22:30:35.741Z",
+        "lastSuccessAt": "2026-12-27T22:30:35.741Z",
         "dataAsOf": "2026-12-16T00:00:00.000Z",
         "asOfKind": "source",
         "source": "fred.stlouisfed.org",
@@ -40785,8 +40785,8 @@
         "usable": true,
         "stale": true,
         "expired": false,
-        "ageMs": 1584,
-        "dataAgeMs": 999780061,
+        "ageMs": 1429,
+        "dataAgeMs": 1031437166,
         "warnings": [
           "data at 2026-12-16T00:00:00.000Z exceeds dataWarnMs 864000000ms"
         ],
@@ -40796,8 +40796,8 @@
           "dataWarnMs": 864000000,
           "dataBlockMs": 2592000000
         },
-        "lastAttemptAt": "2026-12-27T13:42:58.477Z",
-        "lastSuccessAt": "2026-12-27T13:42:58.477Z",
+        "lastAttemptAt": "2026-12-27T22:30:35.737Z",
+        "lastSuccessAt": "2026-12-27T22:30:35.737Z",
         "dataAsOf": "2026-12-16T00:00:00.000Z",
         "asOfKind": "source",
         "source": "fred.stlouisfed.org",
@@ -40814,8 +40814,8 @@
         "usable": true,
         "stale": false,
         "expired": false,
-        "ageMs": 1349,
-        "dataAgeMs": 308580061,
+        "ageMs": 1236,
+        "dataAgeMs": 340237166,
         "warnings": [],
         "policy": {
           "fetchWarnMs": 1800000,
@@ -40823,8 +40823,8 @@
           "dataWarnMs": 432000000,
           "dataBlockMs": 1209600000
         },
-        "lastAttemptAt": "2026-12-27T13:42:58.712Z",
-        "lastSuccessAt": "2026-12-27T13:42:58.712Z",
+        "lastAttemptAt": "2026-12-27T22:30:35.930Z",
+        "lastSuccessAt": "2026-12-27T22:30:35.930Z",
         "dataAsOf": "2026-12-24T00:00:00.000Z",
         "asOfKind": "source",
         "source": "fred.stlouisfed.org",
@@ -40841,8 +40841,8 @@
         "usable": true,
         "stale": false,
         "expired": false,
-        "ageMs": 33,
-        "dataAgeMs": 49380061,
+        "ageMs": 34,
+        "dataAgeMs": 81037166,
         "warnings": [],
         "policy": {
           "fetchWarnMs": 1800000,
@@ -40850,8 +40850,8 @@
           "dataWarnMs": 259200000,
           "dataBlockMs": 604800000
         },
-        "lastAttemptAt": "2026-12-27T13:43:00.028Z",
-        "lastSuccessAt": "2026-12-27T13:43:00.028Z",
+        "lastAttemptAt": "2026-12-27T22:30:37.132Z",
+        "lastSuccessAt": "2026-12-27T22:30:37.132Z",
         "dataAsOf": "2026-12-27T00:00:00.000Z",
         "asOfKind": "source",
         "source": "binance/BTCUSDT-1d",
@@ -40868,8 +40868,8 @@
         "usable": true,
         "stale": false,
         "expired": false,
-        "ageMs": 1624,
-        "dataAgeMs": 308580061,
+        "ageMs": 1469,
+        "dataAgeMs": 340237166,
         "warnings": [],
         "policy": {
           "fetchWarnMs": 1800000,
@@ -40877,8 +40877,8 @@
           "dataWarnMs": 432000000,
           "dataBlockMs": 1209600000
         },
-        "lastAttemptAt": "2026-12-27T13:42:58.437Z",
-        "lastSuccessAt": "2026-12-27T13:42:58.437Z",
+        "lastAttemptAt": "2026-12-27T22:30:35.697Z",
+        "lastSuccessAt": "2026-12-27T22:30:35.697Z",
         "dataAsOf": "2026-12-24T00:00:00.000Z",
         "asOfKind": "source",
         "source": "yahoo.finance/MSTR",
@@ -40904,8 +40904,8 @@
       "usable": true,
       "stale": false,
       "expired": false,
-      "ageMs": 1654,
-      "dataAgeMs": 1655,
+      "ageMs": 1564,
+      "dataAgeMs": 1564,
       "warnings": [],
       "policy": {
         "fetchWarnMs": 1800000,
@@ -40913,9 +40913,9 @@
         "dataWarnMs": 1800000,
         "dataBlockMs": 21600000
       },
-      "lastAttemptAt": "2026-12-27T13:42:58.407Z",
-      "lastSuccessAt": "2026-12-27T13:42:58.407Z",
-      "dataAsOf": "2026-12-27T13:42:58.406Z",
+      "lastAttemptAt": "2026-12-27T22:30:35.602Z",
+      "lastSuccessAt": "2026-12-27T22:30:35.602Z",
+      "dataAsOf": "2026-12-27T22:30:35.602Z",
       "asOfKind": "received",
       "source": "coinglass/microStrategyCostV2",
       "lastError": null,
@@ -40940,7 +40940,7 @@
         "dataWarnMs": 1800000,
         "dataBlockMs": 21600000
       },
-      "lastAttemptAt": "2026-12-27T13:42:58.243Z",
+      "lastAttemptAt": "2026-12-27T22:30:35.446Z",
       "lastSuccessAt": null,
       "dataAsOf": null,
       "asOfKind": null,
