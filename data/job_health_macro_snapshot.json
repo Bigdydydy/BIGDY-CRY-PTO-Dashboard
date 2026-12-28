@@ -1,13 +1,13 @@
 {
   "id": "macro_snapshot",
-  "status": "failed",
-  "lastAttemptAt": "2026-12-28T07:02:30.930Z",
+  "status": "partial",
+  "lastAttemptAt": "2026-12-28T22:47:46.991Z",
   "lastSuccessAt": "2026-11-11T06:49:32.746Z",
-  "lastError": "macro: macro health DEGRADED; preferreds: preferreds health DEGRADED; mstr_disclosures: mstr disclosures health DEGRADED",
+  "lastError": "macro: macro health DEGRADED; mstr_disclosures: mstr disclosures health DEGRADED",
   "steps": {
     "macro": {
       "status": "failed",
-      "lastAttemptAt": "2026-12-28T07:02:32.612Z",
+      "lastAttemptAt": "2026-12-28T22:47:49.029Z",
       "lastSuccessAt": "2026-11-11T06:49:31.476Z",
       "lastError": "macro health DEGRADED",
       "dataAsOf": "2026-12-28T00:00:00.000Z",
@@ -15,18 +15,18 @@
     },
     "mstr_disclosures": {
       "status": "failed",
-      "lastAttemptAt": "2026-12-28T07:02:33.352Z",
+      "lastAttemptAt": "2026-12-28T22:47:50.043Z",
       "lastSuccessAt": "2026-11-23T07:55:15.301Z",
       "lastError": "mstr disclosures health DEGRADED",
-      "dataAsOf": "2026-12-28T07:02:33.350Z",
+      "dataAsOf": "2026-12-28T22:47:50.041Z",
       "verifiedSkip": false
     },
     "preferreds": {
-      "status": "failed",
-      "lastAttemptAt": "2026-12-28T07:02:33.620Z",
-      "lastSuccessAt": "2026-12-26T22:09:33.781Z",
-      "lastError": "preferreds health DEGRADED",
-      "dataAsOf": "2026-12-24T00:00:00.000Z",
+      "status": "ok",
+      "lastAttemptAt": "2026-12-28T22:47:50.194Z",
+      "lastSuccessAt": "2026-12-28T22:47:50.194Z",
+      "lastError": null,
+      "dataAsOf": "2026-12-28T00:00:00.000Z",
       "verifiedSkip": false
     }
   }
