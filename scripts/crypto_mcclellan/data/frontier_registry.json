@@ -38,14 +38,14 @@
   "address": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
   "chain": "bsc",
   "first_qualified": "2026-11-03",
-  "last_qualified": "2026-12-27",
+  "last_qualified": "2026-12-29",
   "symbol": "PIEVERSE"
  },
  "bsc:0x10d4183389e99233db3cc981c43443ebd28ebd5e": {
   "address": "0x10d4183389e99233db3cc981c43443ebd28ebd5e",
   "chain": "bsc",
   "first_qualified": "2026-10-10",
-  "last_qualified": "2026-12-28",
+  "last_qualified": "2026-12-29",
   "symbol": "DGAI"
  },
  "bsc:0x1d28d989f9e3ccb8b15d0cec601734514f958e4d": {
@@ -73,7 +73,7 @@
   "address": "0x30117e4bc17d7b044194b76a38365c53b72f7d49",
   "chain": "bsc",
   "first_qualified": "2026-12-26",
-  "last_qualified": "2026-12-28",
+  "last_qualified": "2026-12-29",
   "symbol": "GWEI"
  },
  "bsc:0x36c51c465f5f8f25dc201f0152357cca394d2510": {
@@ -94,21 +94,21 @@
   "address": "0x3aee7602b612de36088f3ffed8c8f10e86ebf2bf",
   "chain": "bsc",
   "first_qualified": "2026-12-16",
-  "last_qualified": "2026-12-23",
+  "last_qualified": "2026-12-29",
   "symbol": "BANK"
  },
  "bsc:0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07": {
   "address": "0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07",
   "chain": "bsc",
   "first_qualified": "2026-10-29",
-  "last_qualified": "2026-12-28",
+  "last_qualified": "2026-12-29",
   "symbol": "IDOL"
  },
  "bsc:0x3d4f0513e8a29669b960f9dbca61861548a9a760": {
   "address": "0x3d4f0513e8a29669b960f9dbca61861548a9a760",
   "chain": "bsc",
   "first_qualified": "2026-10-05",
-  "last_qualified": "2026-12-28",
+  "last_qualified": "2026-12-29",
   "symbol": "$BANANA"
  },
  "bsc:0x3e5d4f8aee0d9b3082d5f6da5d6e225d17ba9ea0": {
@@ -122,7 +122,7 @@
   "address": "0x444045b0ee1ee319a660a5e3d604ca0ffa35acaa",
   "chain": "bsc",
   "first_qualified": "2026-10-12",
-  "last_qualified": "2026-12-23",
+  "last_qualified": "2026-12-29",
   "symbol": "BTW"
  },
  "bsc:0x477c2c0459004e3354ba427fa285d7c053203c0e": {
@@ -230,13 +230,6 @@
   "last_qualified": "2026-11-29",
   "symbol": "币安人生模拟"
  },
- "bsc:0x6fdfc210c43480ead45e60e3d57fabe94ba57777": {
-  "address": "0x6fdfc210c43480ead45e60e3d57fabe94ba57777",
-  "chain": "bsc",
-  "first_qualified": "2026-11-28",
-  "last_qualified": "2026-11-28",
-  "symbol": "WLFI"
- },
  "bsc:0x7123ca9aa32c1c625bd1d7ee1ee220dab532b642": {
   "address": "0x7123ca9aa32c1c625bd1d7ee1ee220dab532b642",
   "chain": "bsc",
@@ -293,13 +286,6 @@
   "last_qualified": "2026-12-24",
   "symbol": "CLO"
  },
- "bsc:0x83baea267ba4397529ddc7d95f1a9afaf78d0bab": {
-  "address": "0x83baea267ba4397529ddc7d95f1a9afaf78d0bab",
-  "chain": "bsc",
-  "first_qualified": "2026-11-28",
-  "last_qualified": "2026-11-28",
-  "symbol": "SPACEXCOIN"
- },
  "bsc:0x8888cef3923385c7f90ade66d09f41fb16668888": {
   "address": "0x8888cef3923385c7f90ade66d09f41fb16668888",
   "chain": "bsc",
@@ -353,7 +339,7 @@
   "address": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
   "chain": "bsc",
   "first_qualified": "2026-10-22",
-  "last_qualified": "2026-12-28",
+  "last_qualified": "2026-12-29",
   "symbol": "SKYAI"
  },
  "bsc:0x95a39daf6a3f795178b0ac2bfb552771e6f57777": {
@@ -395,7 +381,7 @@
   "address": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
   "chain": "bsc",
   "first_qualified": "2026-12-07",
-  "last_qualified": "2026-12-28",
+  "last_qualified": "2026-12-29",
   "symbol": "POWER"
  },
  "bsc:0xa17df9706f3be0ae1bd3c90003f279d124577777": {
@@ -423,7 +409,7 @@
   "address": "0xa991f61940095aea0724ef54077223b048c5cf7b",
   "chain": "bsc",
   "first_qualified": "2026-10-16",
-  "last_qualified": "2026-12-21",
+  "last_qualified": "2026-12-29",
   "symbol": "DNA"
  },
  "bsc:0xa993779197474f0cbb1003f17273bd22b8e57777": {
@@ -447,6 +433,13 @@
   "last_qualified": "2026-12-04",
   "symbol": "QANX"
  },
+ "bsc:0xacfee1da9cdf7c85e3047c0f7027f6d989997777": {
+  "address": "0xacfee1da9cdf7c85e3047c0f7027f6d989997777",
+  "chain": "bsc",
+  "first_qualified": "2026-12-29",
+  "last_qualified": "2026-12-29",
+  "symbol": "CAS20"
+ },
  "bsc:0xadd75ead820392b77fda17518b8cc6b87b977777": {
   "address": "0xadd75ead820392b77fda17518b8cc6b87b977777",
   "chain": "bsc",
@@ -465,7 +458,7 @@
   "address": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
   "chain": "bsc",
   "first_qualified": "2026-11-30",
-  "last_qualified": "2026-12-28",
+  "last_qualified": "2026-12-29",
   "symbol": "FIGHT"
  },
  "bsc:0xb2e5b8922bc0f6762b32e15fa98d0458cf3b7777": {
@@ -542,7 +535,7 @@
   "address": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
   "chain": "bsc",
   "first_qualified": "2026-10-04",
-  "last_qualified": "2026-12-28",
+  "last_qualified": "2026-12-29",
   "symbol": "ARK"
  },
  "bsc:0xcb851ef97a9c192bfb65a00203f3aeaf6dd87777": {
@@ -598,7 +591,7 @@
   "address": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
   "chain": "bsc",
   "first_qualified": "2026-12-01",
-  "last_qualified": "2026-12-28",
+  "last_qualified": "2026-12-29",
   "symbol": "RIVER"
  },
  "bsc:0xdf17ac8afd4a714228691a8e2358bc01fd127777": {
@@ -654,14 +647,14 @@
   "address": "0x020bfc650a365f8bb26819deaabf3e21291018b4",
   "chain": "robinhood",
   "first_qualified": "2026-10-04",
-  "last_qualified": "2026-12-28",
+  "last_qualified": "2026-12-29",
   "symbol": "CASHCAT"
  },
  "robinhood:0x0339f5459fc690ac85f1782e15782a151b4a9e1b": {
   "address": "0x0339f5459fc690ac85f1782e15782a151b4a9e1b",
   "chain": "robinhood",
   "first_qualified": "2026-11-10",
-  "last_qualified": "2026-12-28",
+  "last_qualified": "2026-12-29",
   "symbol": "WALLET"
  },
  "robinhood:0x06515de6734af92d4afad354ce2b18db72258d6f": {
@@ -745,7 +738,7 @@
   "address": "0x39dbed3a2bd333467115de45665cc57f813c4571",
   "chain": "robinhood",
   "first_qualified": "2026-10-04",
-  "last_qualified": "2026-12-28",
+  "last_qualified": "2026-12-29",
   "symbol": "PONS"
  },
  "robinhood:0x3bb0c695cc024caa84906c53839c37c1f38aae04": {
@@ -874,13 +867,6 @@
   "last_qualified": "2026-12-06",
   "symbol": "PONS"
  },
- "robinhood:0x6d15a3e6b90d13d9c6d0530c0da23030f7dea8df": {
-  "address": "0x6d15a3e6b90d13d9c6d0530c0da23030f7dea8df",
-  "chain": "robinhood",
-  "first_qualified": "2026-11-28",
-  "last_qualified": "2026-11-28",
-  "symbol": "PONS"
- },
  "robinhood:0x717d38587504b79e2e888c860bd1569c0d5984af": {
   "address": "0x717d38587504b79e2e888c860bd1569c0d5984af",
   "chain": "robinhood",
@@ -929,13 +915,6 @@
   "first_qualified": "2026-12-17",
   "last_qualified": "2026-12-17",
   "symbol": "PONS"
- },
- "robinhood:0x7c63adbe03775153782f65f4fa9de6d97d5b4f25": {
-  "address": "0x7c63adbe03775153782f65f4fa9de6d97d5b4f25",
-  "chain": "robinhood",
-  "first_qualified": "2026-11-26",
-  "last_qualified": "2026-11-28",
-  "symbol": "ORBIO"
  },
  "robinhood:0x829a70b3216904f680674b3d758a29b5eb9e8fd6": {
   "address": "0x829a70b3216904f680674b3d758a29b5eb9e8fd6",
@@ -993,19 +972,19 @@
   "last_qualified": "2026-12-15",
   "symbol": "PONS"
  },
+ "robinhood:0x8d2390d6f1a7c1237524f623f8530a93fb54868b": {
+  "address": "0x8d2390d6f1a7c1237524f623f8530a93fb54868b",
+  "chain": "robinhood",
+  "first_qualified": "2026-12-29",
+  "last_qualified": "2026-12-29",
+  "symbol": "CASHCAT"
+ },
  "robinhood:0x91a2dae9699f0b82540b5886b0d8759c22820ba3": {
   "address": "0x91a2dae9699f0b82540b5886b0d8759c22820ba3",
   "chain": "robinhood",
   "first_qualified": "2026-12-28",
-  "last_qualified": "2026-12-28",
+  "last_qualified": "2026-12-29",
   "symbol": "MUSEBOOK"
- },
- "robinhood:0x922eb74a72d3173ef08a355e2172db7c0322ad5d": {
-  "address": "0x922eb74a72d3173ef08a355e2172db7c0322ad5d",
-  "chain": "robinhood",
-  "first_qualified": "2026-11-28",
-  "last_qualified": "2026-11-28",
-  "symbol": "CLAUDE"
  },
  "robinhood:0x96348e996bca997bf467557753a25be98d2f3021": {
   "address": "0x96348e996bca997bf467557753a25be98d2f3021",
@@ -1042,18 +1021,11 @@
   "last_qualified": "2026-12-12",
   "symbol": "CASHCAT"
  },
- "robinhood:0x9f7eea82a42bedbc0a6c3533528abb31d0fa0330": {
-  "address": "0x9f7eea82a42bedbc0a6c3533528abb31d0fa0330",
-  "chain": "robinhood",
-  "first_qualified": "2026-11-28",
-  "last_qualified": "2026-11-28",
-  "symbol": "CASHCAT"
- },
  "robinhood:0x9fae5c14252275bea63cb5bcaac9793cd87c1e18": {
   "address": "0x9fae5c14252275bea63cb5bcaac9793cd87c1e18",
   "chain": "robinhood",
   "first_qualified": "2026-12-09",
-  "last_qualified": "2026-12-26",
+  "last_qualified": "2026-12-29",
   "symbol": "CLAWDE"
  },
  "robinhood:0xa25b2ab5e74227445177479216626ccffc42019a": {
@@ -1147,13 +1119,6 @@
   "last_qualified": "2026-12-02",
   "symbol": "HEY"
  },
- "robinhood:0xb442ffa4f7ed5725a7ec83a86fb59da380d1fabb": {
-  "address": "0xb442ffa4f7ed5725a7ec83a86fb59da380d1fabb",
-  "chain": "robinhood",
-  "first_qualified": "2026-11-26",
-  "last_qualified": "2026-11-28",
-  "symbol": "AI"
- },
  "robinhood:0xb63318c9b279d0844495a13856c137b2f0adfca0": {
   "address": "0xb63318c9b279d0844495a13856c137b2f0adfca0",
   "chain": "robinhood",
@@ -1193,7 +1158,7 @@
   "address": "0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
   "chain": "robinhood",
   "first_qualified": "2026-11-20",
-  "last_qualified": "2026-12-28",
+  "last_qualified": "2026-12-29",
   "symbol": "ANT"
  },
  "robinhood:0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880": {
@@ -1223,13 +1188,6 @@
   "first_qualified": "2026-12-14",
   "last_qualified": "2026-12-14",
   "symbol": "PONS"
- },
- "robinhood:0xbf359771d9eff686962fa80edda9ce396f6a3bd4": {
-  "address": "0xbf359771d9eff686962fa80edda9ce396f6a3bd4",
-  "chain": "robinhood",
-  "first_qualified": "2026-11-26",
-  "last_qualified": "2026-11-28",
-  "symbol": "HOOKR"
  },
  "robinhood:0xc38c332012a9116dcade0c7f43b5d3c71799a9f8": {
   "address": "0xc38c332012a9116dcade0c7f43b5d3c71799a9f8",
@@ -1322,6 +1280,13 @@
   "last_qualified": "2026-12-27",
   "symbol": "PNUT"
  },
+ "robinhood:0xd20c3bf5b1beeafe97cf0ee04bb09bae7dfb65db": {
+  "address": "0xd20c3bf5b1beeafe97cf0ee04bb09bae7dfb65db",
+  "chain": "robinhood",
+  "first_qualified": "2026-12-29",
+  "last_qualified": "2026-12-29",
+  "symbol": "PONS"
+ },
  "robinhood:0xd55e2e265e41c937f3fcdc27448ae37885399e2b": {
   "address": "0xd55e2e265e41c937f3fcdc27448ae37885399e2b",
   "chain": "robinhood",
@@ -1392,13 +1357,6 @@
   "last_qualified": "2026-12-13",
   "symbol": "DELTA"
  },
- "robinhood:0xe92906149fef3599175f6b3fca3e96954388fb46": {
-  "address": "0xe92906149fef3599175f6b3fca3e96954388fb46",
-  "chain": "robinhood",
-  "first_qualified": "2026-11-26",
-  "last_qualified": "2026-11-28",
-  "symbol": "FIONA"
- },
  "robinhood:0xeabdc123c559d0db5c69fc754a9ae0d6aa838205": {
   "address": "0xeabdc123c559d0db5c69fc754a9ae0d6aa838205",
   "chain": "robinhood",
@@ -1448,6 +1406,13 @@
   "last_qualified": "2026-12-04",
   "symbol": "PRIORS"
  },
+ "robinhood:0xee88be651d6347bcb7d45e289fd5a2612c140c36": {
+  "address": "0xee88be651d6347bcb7d45e289fd5a2612c140c36",
+  "chain": "robinhood",
+  "first_qualified": "2026-12-29",
+  "last_qualified": "2026-12-29",
+  "symbol": "AI"
+ },
  "robinhood:0xf2915d1e3c1b0c769d0c756ec43f1c1f6c99cd03": {
   "address": "0xf2915d1e3c1b0c769d0c756ec43f1c1f6c99cd03",
   "chain": "robinhood",
@@ -1468,6 +1433,13 @@
   "first_qualified": "2026-12-28",
   "last_qualified": "2026-12-28",
   "symbol": "CASHCAT"
+ },
+ "robinhood:0xf3f3bb4ae4097724fbbfc6bfc3a0e312cb6e3b61": {
+  "address": "0xf3f3bb4ae4097724fbbfc6bfc3a0e312cb6e3b61",
+  "chain": "robinhood",
+  "first_qualified": "2026-12-29",
+  "last_qualified": "2026-12-29",
+  "symbol": "ORBIO"
  },
  "robinhood:0xff080c8ce2e5feadaca0da81314ae59d232d4afd": {
   "address": "0xff080c8ce2e5feadaca0da81314ae59d232d4afd",
@@ -1588,6 +1560,13 @@
   "last_qualified": "2026-11-30",
   "symbol": "KARENBENCH"
  },
+ "solana:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": {
+  "address": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
+  "chain": "solana",
+  "first_qualified": "2026-12-29",
+  "last_qualified": "2026-12-29",
+  "symbol": "MEOWZILLA"
+ },
  "solana:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": {
   "address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
   "chain": "solana",
@@ -1643,6 +1622,13 @@
   "first_qualified": "2026-12-23",
   "last_qualified": "2026-12-24",
   "symbol": "SOLC"
+ },
+ "solana:9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump": {
+  "address": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
+  "chain": "solana",
+  "first_qualified": "2026-12-29",
+  "last_qualified": "2026-12-29",
+  "symbol": "BAN"
  },
  "solana:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": {
   "address": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
@@ -1928,7 +1914,7 @@
   "address": "SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump",
   "chain": "solana",
   "first_qualified": "2026-12-24",
-  "last_qualified": "2026-12-28",
+  "last_qualified": "2026-12-29",
   "symbol": "USFF"
  },
  "solana:Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x": {
@@ -1949,7 +1935,7 @@
   "address": "yXTfwHhD1eUQtzp6yNnEKFtzBZPdUh5ACbd6fW5pump",
   "chain": "solana",
   "first_qualified": "2026-12-26",
-  "last_qualified": "2026-12-28",
+  "last_qualified": "2026-12-29",
   "symbol": "FCR"
  }
 }
