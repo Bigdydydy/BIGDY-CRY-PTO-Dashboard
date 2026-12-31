@@ -3,9 +3,9 @@
   "title": "加密麦克莱伦市场宽度振荡器",
   "subtitle": "Core Top 100 (按前次采样市值) vs 链上 Meme (Solana · BSC · Robinhood) · 比率调整 McClellan",
   "version": "3.0.0",
-  "generated_at": "2026-12-30T07:15:11Z",
-  "benchmark_date": "2026-12-30",
-  "total_days": 452,
+  "generated_at": "2026-12-31T07:20:39Z",
+  "benchmark_date": "2026-12-31",
+  "total_days": 453,
   "sampling_basis": "daily_snapshots_not_fixed_utc_close",
   "quality": {
    "historical_candidate_survivorship_bias": true,
@@ -80,13 +80,13 @@
   "frontier": null
  },
  "current": {
-  "date": "2026-12-30",
-  "btc_close": 48576.0,
+  "date": "2026-12-31",
+  "btc_close": 50838.0,
   "core": {
    "ready": false,
-   "breadth_days": 452,
+   "breadth_days": 453,
    "warmup_days": 40,
-   "valid_streak_days": 18,
+   "valid_streak_days": 19,
    "last_valid": {
     "date": "2026-11-12",
     "oscillator": -38.71,
@@ -101,78 +101,78 @@
      "super-cat"
     ]
    },
-   "date": "2026-12-30",
-   "advances": 32,
-   "declines": 68,
-   "unchanged": 0,
+   "date": "2026-12-31",
+   "advances": 84,
+   "declines": 14,
+   "unchanged": 2,
    "constituents": 100,
-   "ramo": -360.0,
+   "ramo": 714.3,
    "oscillator": null,
    "summation": null,
    "summation_change_10d": null,
    "percentile": null,
    "expected_constituents": 100,
    "coverage_pct": 100.0,
-   "observed_at": "2026-12-30T07:13:27Z",
+   "observed_at": "2026-12-31T07:17:59Z",
    "sampling_time_verified": true
   },
   "frontier": {
    "ready": true,
-   "breadth_days": 87,
+   "breadth_days": 88,
    "warmup_days": 40,
-   "valid_streak_days": 87,
+   "valid_streak_days": 88,
    "last_valid": {
-    "date": "2026-12-30",
-    "oscillator": 1.69,
-    "summation": 684.7
+    "date": "2026-12-31",
+    "oscillator": 6.22,
+    "summation": 690.9
    },
    "last_reset": null,
-   "date": "2026-12-30",
-   "advances": 24,
-   "declines": 38,
-   "unchanged": 2,
-   "constituents": 64,
-   "ramo": -200.0,
-   "oscillator": 1.69,
-   "summation": 684.7,
-   "summation_change_10d": -8.4,
-   "percentile": 28.0,
-   "expected_constituents": 64,
+   "date": "2026-12-31",
+   "advances": 25,
+   "declines": 34,
+   "unchanged": 1,
+   "constituents": 60,
+   "ramo": -94.0,
+   "oscillator": 6.22,
+   "summation": 690.9,
+   "summation_change_10d": -14.7,
+   "percentile": 38.0,
+   "expected_constituents": 60,
    "coverage_pct": 100.0,
-   "observed_at": "2026-12-30T07:14:40Z",
+   "observed_at": "2026-12-31T07:19:51Z",
    "sampling_time_verified": true,
    "started": "2026-10-04",
-   "tracked_today": 60,
+   "tracked_today": 63,
    "tracked_by_chain": {
-    "solana": 15,
+    "solana": 17,
     "bsc": 29,
-    "robinhood": 16
+    "robinhood": 17
    },
    "chains": {
     "bsc": {
-     "adv": 12,
-     "dec": 16,
+     "adv": 9,
+     "dec": 19,
      "n": 29
     },
     "robinhood": {
-     "adv": 4,
-     "dec": 16,
-     "n": 20
+     "adv": 7,
+     "dec": 9,
+     "n": 16
     },
     "solana": {
-     "adv": 8,
+     "adv": 9,
      "dec": 6,
      "n": 15
     }
    },
-   "dead": 7,
+   "dead": 4,
    "entries": 9,
-   "exits": 13,
-   "age_median": 20.5,
+   "exits": 6,
+   "age_median": 23.0,
    "low_sample": false,
-   "ramo_pooled": -225.8,
-   "anchor_corr_days": 46,
-   "anchor_corr": -0.21
+   "ramo_pooled": -152.5,
+   "anchor_corr_days": 47,
+   "anchor_corr": -0.2
   }
  },
  "series": [
@@ -11489,8 +11489,8 @@
   {
    "date": "2026-12-29",
    "btc_close": 48718.0,
-   "dex_volume": null,
-   "dex_momentum": null,
+   "dex_volume": 2.043,
+   "dex_momentum": -21.7,
    "core_adv": 77,
    "core_dec": 22,
    "core_n": 100,
@@ -11545,6 +11545,36 @@
    "frontier_age_median": 20.5,
    "frontier_low_sample": false,
    "frontier_ramo_pooled": -225.8
+  },
+  {
+   "date": "2026-12-31",
+   "btc_close": 50838.0,
+   "dex_volume": null,
+   "dex_momentum": null,
+   "core_adv": 84,
+   "core_dec": 14,
+   "core_n": 100,
+   "core_ramo": 714.3,
+   "core_oscillator": null,
+   "core_summation": null,
+   "core_band_low": -61.11,
+   "core_band_high": 57.32,
+   "core_coverage_pct": 100.0,
+   "frontier_adv": 25,
+   "frontier_dec": 34,
+   "frontier_n": 60,
+   "frontier_ramo": -94.0,
+   "frontier_oscillator": 6.22,
+   "frontier_summation": 690.9,
+   "frontier_band_low": null,
+   "frontier_band_high": null,
+   "frontier_coverage_pct": 100.0,
+   "frontier_dead": 4,
+   "frontier_entries": 9,
+   "frontier_exits": 6,
+   "frontier_age_median": 23.0,
+   "frontier_low_sample": false,
+   "frontier_ramo_pooled": -152.5
   }
  ],
  "structure": {
@@ -11567,27 +11597,27 @@
    "fixed_danger_threshold": null
   },
   "current": {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "ready": false,
    "index_ready": true,
    "status": "warming_up",
-   "consecutive_days": 18,
-   "ew_index": 98.3531,
-   "cw_index": 101.8335,
+   "consecutive_days": 19,
+   "ew_index": 101.394,
+   "cw_index": 106.1836,
    "ew_drawdown_52w": null,
    "cw_drawdown_52w": null,
    "drawdown_gap_pp": null,
    "gap_percentile": null,
-   "median_constituent_drawdown_52w": 59.0504,
+   "median_constituent_drawdown_52w": 56.5163,
    "drawdown_eligible": 95,
-   "pct_above_sma200": 18.3673,
-   "sma200_eligible": 98,
+   "pct_above_sma200": 18.5567,
+   "sma200_eligible": 97,
    "constituents": 100,
    "expected_constituents": 100,
    "coverage_pct": 100.0,
    "realized_vol_30d": null,
    "alt_btc_corr_30d": null,
-   "volatility_observations": 18
+   "volatility_observations": 19
   },
   "series": [
    {
@@ -21985,6 +22015,29 @@
     "realized_vol_30d": null,
     "alt_btc_corr_30d": null,
     "volatility_observations": 18
+   },
+   {
+    "date": "2026-12-31",
+    "ready": false,
+    "index_ready": true,
+    "status": "warming_up",
+    "consecutive_days": 19,
+    "ew_index": 101.394,
+    "cw_index": 106.1836,
+    "ew_drawdown_52w": null,
+    "cw_drawdown_52w": null,
+    "drawdown_gap_pp": null,
+    "gap_percentile": null,
+    "median_constituent_drawdown_52w": 56.5163,
+    "drawdown_eligible": 95,
+    "pct_above_sma200": 18.5567,
+    "sma200_eligible": 97,
+    "constituents": 100,
+    "expected_constituents": 100,
+    "coverage_pct": 100.0,
+    "realized_vol_30d": null,
+    "alt_btc_corr_30d": null,
+    "volatility_observations": 19
    }
   ]
  }
